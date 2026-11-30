@@ -1,0 +1,79 @@
+[
+  {
+    "id": "4cd07d5108f2806d",
+    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "date": "2026-11-30",
+    "description": "The Commerce Department's Bureau of Industry and Security introduced a rule this month intended to block Chinese firms from accessing Nvidia chips housed in data centers outside China. Analysts quoted by CNBC expect the gap between leading U.S. and Chinese frontier models to widen through 2027 as a result.",
+    "score": 7,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "d26656799fa51863",
+    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "date": "2026-11-30",
+    "description": "Sakana AI CEO David Ha argued that foundation models lose value faster than almost any asset in history as training costs keep falling. He said this lets the Tokyo-based startup aim to train its Sawara model on a far smaller budget than other frontier labs.",
+    "score": 5,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "97f1d83c37bcdcc0",
+    "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+    "vendor": "Industry",
+    "source": "bloomberg.com",
+    "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+    "date": "2026-11-29",
+    "description": "Bloomberg reports that Amazon is building a multibillion-dollar business selling its homegrown AI chips to other companies, beyond its own AWS workloads. The move would put Amazon in more direct competition with Nvidia in the AI accelerator market.",
+    "score": 7,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "e244696219a187d5",
+    "title": "Inside Anthropic's culture clash: Effective Altruists, IPO hopefuls, and an acrimonious split with the safety movement that helped create it",
+    "vendor": "Anthropic",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+    "date": "2026-11-28",
+    "description": "Fortune examines tensions between Anthropic and parts of the AI safety and effective altruism community following its IPO, including a coalition that issued a critical \"MisAnthropic Statement\" on pricing day. The piece notes the company's market value closed its first trading day near $1.76 trillion before slipping closer to $1 trillion.",
+    "score": 6,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "e67b3bf3d1073f39",
+    "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+    "vendor": "Industry",
+    "source": "bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term",
+    "date": "2026-11-28",
+    "description": "President Donald Trump said in a social media post that the Securities and Exchange Commission plans to require use of the term \"super intelligence,\" renewing his push to rebrand artificial intelligence. No SEC rule details were provided alongside the statement.",
+    "score": 5,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "8506e313bad48247",
+    "title": "Cryptography researchers form new group amid rising speculation about AI's ability to break encryption",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+    "date": "2026-11-29",
+    "description": "A group of prominent cryptographers has formed a new organization to review research claiming to break cryptographic systems. It comes amid speculation about whether AI labs could crack encryption, though the group says it has not identified any compromised systems.",
+    "score": 6,
+    "scraped_at": "2026-11-30"
+  },
+  {
+    "id": "5c51ed952ce48274",
+    "title": "Predictions 2027 and beyond: Amazon's Werner Vogels on the human advantage in AI",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+    "date": "2026-11-28",
+    "description": "SiliconANGLE analyzes Amazon CTO Werner Vogels' annual technology predictions for 2027 and beyond. His outlook covers biological computing, autonomous security defense, digital sovereignty, personalized medicine and interfaces that decode human intent.",
+    "score": 4,
+    "scraped_at": "2026-11-30"
+  }
+]
