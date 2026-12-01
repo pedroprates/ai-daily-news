@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T07:41:47.602553+00:00",
+  "updated_at": "2026-12-01T07:41:43.862988+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -7822,6 +7822,105 @@
       "description": "SiliconANGLE analyzes Amazon CTO Werner Vogels' annual technology predictions for 2027 and beyond. His outlook covers biological computing, autonomous security defense, digital sovereignty, personalized medicine and interfaces that decode human intent.",
       "score": 4,
       "scraped_at": "2026-11-30"
+    },
+    {
+      "id": "03f5a2031dd52d2c",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "vendor": "Anthropic",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-11-30",
+      "description": "Anthropic has pushed pretraining of its next frontier model from November to January, a delay of at least six weeks, to focus on security and alignment work. In an accompanying essay, CEO Dario Amodei called for risk assessment standards, independent auditing and laws to pace frontier capabilities, and said Anthropic will trial a 14-day waiting period before using frontier-advancing models to research future ones.",
+      "score": 9,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "88b2e871c6bebda3",
+      "title": "Anthropic CEO details AI training delay as OpenAI echoes calls for guardrails",
+      "vendor": "OpenAI",
+      "source": "axios.com",
+      "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "date": "2026-11-30",
+      "description": "On the same day Dario Amodei explained Anthropic's training delay, OpenAI CEO Sam Altman and President Greg Brockman published their own essay calling for guardrails. The OpenAI leaders proposed limits on how far AI intelligence should be allowed to surpass human intelligence, marking a rare public convergence between the two labs on pacing frontier development.",
+      "score": 8,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "4a35f27c9fcb84ca",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "vendor": "Anthropic",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "date": "2026-11-30",
+      "description": "Anthropic shares closed up nearly 16% on Monday, back above $100 for the first time since the company's November 19 IPO. The rally came the same day Anthropic disclosed it was delaying pretraining of its next model to January, with Amodei stressing the decision was proactive rather than a response to any security incident.",
+      "score": 7,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "15609f1d02b9ae87",
+      "title": "SpaceX gives Cursor a new name and faster interface",
+      "vendor": "Cursor",
+      "source": "9to5mac.com",
+      "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+      "date": "2026-11-30",
+      "description": "SpaceX is rebranding Cursor, the AI coding editor it acquired earlier this year, as Grok Build. The update ships with a rewritten Agents Window that SpaceX says is faster and uses less memory; it is available in open beta now, with a broader rollout planned over the coming weeks.",
+      "score": 7,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "6855631a00d3def1",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "date": "2026-11-30",
+      "description": "Ahead of re:Invent 2026, AWS added AI-native documents, spreadsheets and slides to AWS Quick, where people and AI agents edit the same files. Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January; AWS Quick pricing starts at $20 per user per month.",
+      "score": 7,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "dd549002bcd0f370",
+      "title": "Amazon Connect Customer aims to fix complex problems now, rather than putting customers on hold",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/11/30/with-new-updates-amazon-connect-customer-aims-to-fix-complex-problems-now-rather-than-putting-customers-on-hold/",
+      "date": "2026-11-30",
+      "description": "AWS updated Amazon Connect Customer with autonomous AI agents that proactively resolve customer issues. A new Resolutions feature keeps one agent with a customer end to end and escalates to a human only when a transaction exceeds pre-approved refund limits or needs human judgment.",
+      "score": 6,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "5481dd96614b6342",
+      "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+      "date": "2026-11-30",
+      "description": "Amazon WorkSpaces previewed a model in which each user's cloud desktop includes an AI agent configured for that person's role and governed by company policy. The analysis notes that much of the capability remains in preview and highlights its limits for enterprise rollouts.",
+      "score": 6,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "5332919c0c743856",
+      "title": "Why HR may be the bottleneck and the fix to finding financial returns with AI",
+      "vendor": "Industry",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/11/30/ai-roi-problem-hr-bottleneck-financial-return-on-investment-time-savings/",
+      "date": "2026-11-30",
+      "description": "A study from the AI-Driven Enterprise (AIDE) Institute found that of nearly 17,000 AI projects at S&P 500 companies, just 3% report a measurable financial result such as cost savings or new revenue. Fortune argues that HR and workforce redesign, rather than the technology itself, is often the bottleneck to converting time savings into returns.",
+      "score": 6,
+      "scraped_at": "2026-12-01"
+    },
+    {
+      "id": "8a0448a2b095bafc",
+      "title": "Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/11/30/cisco-launches-splunk-secops-on-aws-with-ai-agents-that-work-alongside-human-analysts/",
+      "date": "2026-11-30",
+      "description": "Cisco announced Splunk SecOps on AWS, which uses AI agents to triage security alerts while decision authority remains with human analysts. Beta access opens this week at re:Invent 2026, with general availability planned for 2027.",
+      "score": 5,
+      "scraped_at": "2026-12-01"
     }
   ]
 }
