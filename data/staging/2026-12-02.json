@@ -1,0 +1,90 @@
+[
+  {
+    "id": "3048bf3e024d45ff",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "vendor": "OpenAI",
+    "source": "openai.com",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "date": "2026-12-01",
+    "description": "At AWS re:Invent, OpenAI announced an expanded partnership with Amazon Web Services centered on cybersecurity, saying GPT-6.2 Cyber is coming soon to Amazon Bedrock with stronger cyber-task performance and more efficient token use. The two companies also said they will jointly staff forward deployed engineering teams inside customer environments.",
+    "score": 8,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "a4be173d07722edc",
+    "title": "Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership",
+    "vendor": "OpenAI",
+    "source": "geekwire.com",
+    "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+    "date": "2026-12-01",
+    "description": "Sam Altman appeared at AWS re:Invent as eligible AWS customers gained access to GPT-6 Cyber on Amazon Bedrock through the Daybreak Red program. Altman said OpenAI aims to ship its cyber models on Bedrock the same day it releases them, starting with GPT-6.2 Cyber, and OpenAI is offering up to $25 million in AWS credits to help customers use them.",
+    "score": 7,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "df82825988f0c97d",
+    "title": "After Musk's RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+    "vendor": "Anthropic",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+    "date": "2026-12-01",
+    "description": "Following a weekend rumor amplified by Elon Musk that an AI lab had broken RSA encryption, Anthropic published four theoretical papers on lattice cryptography found with unreleased Claude models. One describes a quantum algorithm that attacks the problems behind the ML-KEM and ML-DSA post-quantum standards faster than known methods, but only at key sizes far larger than those used in practice.",
+    "score": 8,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "8b7e166cfd344921",
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "vendor": "Anthropic",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+    "date": "2026-12-01",
+    "description": "Anthropic said its AI-assisted research lowers long-term confidence in structured lattices, the math underpinning newly finalized post-quantum cryptography standards, while stressing the results have no practical consequences for today's security systems. The company shared the findings with outside cryptographers and the U.S. government before publication.",
+    "score": 8,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "782fd4d1d92bae80",
+    "title": "Phew! AI hasn't broken encryption and thrown the world into chaos",
+    "vendor": "Industry",
+    "source": "theregister.com",
+    "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+    "date": "2026-12-01",
+    "description": "The Register examines the weekend panic over claims that AI had cracked RSA-2048 and Anthropic's subsequent lattice cryptography papers. An outside Cryptography Incident Review Group recommended that organizations continue the transition to post-quantum cryptography.",
+    "score": 6,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "a5b261eb143af56b",
+    "title": "Opt out of AI training for Google Search history",
+    "vendor": "Google",
+    "source": "blog.google",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "date": "2026-11-30",
+    "description": "Google is introducing a stand-alone control that lets users keep Search Services History on while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. The change reverses an all-or-nothing policy criticized by consumer advocates and will roll out globally over the coming months.",
+    "score": 7,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "e07c17d09cbdcb1f",
+    "title": "Apple partnerships expand access to news content in Siri AI responses",
+    "vendor": "Apple",
+    "source": "apple.com",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "date": "2026-11-30",
+    "description": "Apple announced commercial deals with news publishers including the Associated Press, BBC, CNN, The Guardian, Condé Nast and Hearst so Siri AI can draw on their reporting, with answers linking back to sources. Financial terms were not disclosed, and Siri AI remains in beta on Apple Intelligence-enabled devices.",
+    "score": 7,
+    "scraped_at": "2026-12-02"
+  },
+  {
+    "id": "23bc9b5f5958816f",
+    "title": "AWS Continuum expands to cover software supply chains, live attacks and AI agents",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/01/aws-continuum-expands-to-cover-software-supply-chains-live-attacks-and-ai-agents/",
+    "date": "2026-12-01",
+    "description": "AWS used re:Invent to expand its Continuum security offering to cover software supply chains, live attacks and AI agents. The update reflects growing enterprise demand for security tooling that monitors autonomous agents operating in production environments.",
+    "score": 6,
+    "scraped_at": "2026-12-02"
+  }
+]
