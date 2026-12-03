@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T07:41:50.749625+00:00",
+  "updated_at": "2026-12-03T07:41:31.527712+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8009,6 +8009,83 @@
       "description": "AWS used re:Invent to expand its Continuum security offering to cover software supply chains, live attacks and AI agents. The update reflects growing enterprise demand for security tooling that monitors autonomous agents operating in production environments.",
       "score": 6,
       "scraped_at": "2026-12-02"
+    },
+    {
+      "id": "d89450edde032882",
+      "title": "Bringing dots to more people in ChatGPT",
+      "vendor": "OpenAI",
+      "source": "openai.com",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "date": "2026-12-02",
+      "description": "OpenAI is rolling out dots, its always-on agentic assistant, to ChatGPT Plus users worldwide and expanding availability to the EEA, UK and Switzerland. Dots are now available on Plus, Pro and Business plans and enabled by default on ChatGPT Enterprise, which can use them at no extra charge through January 13, 2027. Significant actions still require user approval by default.",
+      "score": 8,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "113a62b2cad7c6cc",
+      "title": "OpenAI ramps up fight with Meta Muse by making its Dots agentic assistant available to more users",
+      "vendor": "OpenAI",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/",
+      "date": "2026-12-02",
+      "description": "Fortune reports that OpenAI is bringing its compute-heavy Dots assistant down from the Pro tier to the cheaper Plus subscription, citing improved efficiency. The move intensifies competition with Meta's Muse in the market for proactive AI personal assistants.",
+      "score": 6,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "7f006054e4be7769",
+      "title": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
+      "vendor": "Google",
+      "source": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-03",
+      "description": "Google introduced Gemini 4 Live and Gemini 4 Live Translate, real-time voice models that can watch a live camera or screen feed and proactively speak up when the scene changes. Google says time to first audio is over 3x faster than Gemini 3.8 Live. The models come to the Gemini app, Search, Translate, Meet, Google AI Studio and the Gemini Live API, with intelligent eyewear support launching December 10.",
+      "score": 9,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "98225834297b63c0",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "vendor": "Cursor",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "date": "2026-12-02",
+      "description": "OpenAI has reversed a planned cutoff of its models from Cursor, now renamed Grok Build under SpaceX. The company said a new agreement with SpaceX keeps OpenAI models available inside the coding tool.",
+      "score": 7,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "55fe49b78c5374bf",
+      "title": "AWS builds out AI strategy with data management, context and on-prem Anthropic",
+      "vendor": "Anthropic",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+      "date": "2026-12-02",
+      "description": "At re:Invent, AWS expanded its AI strategy around data management and context for agents, and made Anthropic's frontier Claude models available on-premises through AWS AI Factories. The on-prem option targets regulated customers that need to run models inside their own data centers.",
+      "score": 8,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "831bfd1e24bffca0",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "date": "2026-12-01",
+      "description": "Amazon released Ergo, an open-weight AI model that can run on AWS or in other computing environments. CNBC frames the launch against a potential US crackdown on Chinese open-weight models, positioning Ergo as a domestic alternative for enterprises.",
+      "score": 7,
+      "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "92c8a776335a37be",
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "date": "2026-12-02",
+      "description": "Senator Bernie Sanders used a Senate floor speech to declare AI a national emergency and urged Congress to act to slow advanced AI development. The speech comes in a week when frontier lab leaders have also called for guardrails on the pace of AI progress.",
+      "score": 6,
+      "scraped_at": "2026-12-03"
     }
   ]
 }
