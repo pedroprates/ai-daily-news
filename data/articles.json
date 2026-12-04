@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T07:41:31.527712+00:00",
+  "updated_at": "2026-12-04T07:41:12.509532+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8086,6 +8086,61 @@
       "description": "Senator Bernie Sanders used a Senate floor speech to declare AI a national emergency and urged Congress to act to slow advanced AI development. The speech comes in a week when frontier lab leaders have also called for guardrails on the pace of AI progress.",
       "score": 6,
       "scraped_at": "2026-12-03"
+    },
+    {
+      "id": "5ab661e33c3b1488",
+      "title": "With ‘Greenlight,’ AWS is using math to keep AI agents from going rogue",
+      "vendor": "Industry",
+      "source": "geekwire.com",
+      "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
+      "date": "2026-12-01",
+      "description": "AWS announced Greenlight at re:Invent 2026, a preview service that uses automated reasoning to formally check whether AI agents can violate the rules they are given. Policies written in the open-source Dogwood language are enforced outside the agent via the Strands Box sandbox, and every action is checked against them. It is available as a Kiro power and as a plugin for Claude Code and Codex.",
+      "score": 8,
+      "scraped_at": "2026-12-04"
+    },
+    {
+      "id": "3c30c17ad2d2c016",
+      "title": "AWS executives: Provable trust moves AI agents into production",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/03/aws-executives-provable-trust-ai-agents-production-awsreinvent/",
+      "date": "2026-12-03",
+      "description": "AWS executives at re:Invent argued that provable guarantees, rather than LLM-based guardrails, are what will move enterprise AI agents from pilots into production. The discussion centres on Greenlight and automated reasoning as a way to give regulated customers verifiable limits on agent behaviour.",
+      "score": 7,
+      "scraped_at": "2026-12-04"
+    },
+    {
+      "id": "e2cb0c57aa1fa873",
+      "title": "Proof beats promises: Five takeaways from Matt Garman's AWS re:Invent keynote",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+      "date": "2026-12-02",
+      "description": "SiliconANGLE distils five takeaways from AWS CEO Matt Garman's re:Invent 2026 keynote, where agents were positioned as the cloud's new primary customers. Themes include formally verified agent controls, agent-centric infrastructure and a push toward measurable enterprise outcomes.",
+      "score": 6,
+      "scraped_at": "2026-12-04"
+    },
+    {
+      "id": "7c20a92fe9431fba",
+      "title": "AI agents in regulated industries revive the cloud trust debate",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/02/ai-agents-regulated-industries-trust-awsreinvent/",
+      "date": "2026-12-02",
+      "description": "Analysis from re:Invent on how financial services, healthcare and other regulated sectors are approaching autonomous AI agents. The piece argues that agent deployments are reopening the same trust, auditability and compliance questions that slowed early cloud adoption.",
+      "score": 6,
+      "scraped_at": "2026-12-04"
+    },
+    {
+      "id": "27049e1738fbdf30",
+      "title": "Forget tokens: how AWS and enterprises are shifting AI ROI to real business metrics",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent/",
+      "date": "2026-12-01",
+      "description": "AWS and enterprise customers at re:Invent described a shift away from token consumption toward business outcomes as the measure of AI return on investment. The article covers how companies are tying agent deployments to concrete operational metrics.",
+      "score": 6,
+      "scraped_at": "2026-12-04"
     }
   ]
 }
