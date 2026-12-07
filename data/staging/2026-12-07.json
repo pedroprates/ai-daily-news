@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ac4c28c6ab04bee8",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "vendor": "OpenAI",
+    "source": "openai.com",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "date": "2026-12-05",
+    "description": "OpenAI and Anthropic jointly disclosed that researchers at each company separately found mathematical weaknesses in some internet cryptography while testing unreleased models. The companies say the findings do not affect NIST's post-quantum standards and are not an immediate public threat, and that they reported them to the US government. Both are withholding methods and accelerating their own post-quantum migrations to the first half of 2027.",
+    "score": 9,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "30dcb36e482c6904",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "vendor": "Anthropic",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-05",
+    "description": "TechCrunch reports on the joint OpenAI–Anthropic statement downplaying the immediate risk of cryptographic weaknesses their unreleased models helped surface. The labs say they have restricted access to the findings and tightened security around their most capable models. The statement follows a week of market and policy anxiety over AI-driven cryptanalysis.",
+    "score": 8,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "7584026c236ad119",
+    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+    "date": "2026-12-06",
+    "description": "CNBC covers how OpenAI and Anthropic are accelerating post-quantum cryptography adoption after their models uncovered weaknesses in existing schemes. The companies are pulling forward internal migrations and backing faster industry-wide moves to NIST's post-quantum standards. The story frames the effort as part of a broader push by tech firms and government to harden internet security.",
+    "score": 7,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "ba9d9b6fa9a6c9e1",
+    "title": "Trump admin, OpenAI, Anthropic issue statements to quell encryption fears",
+    "vendor": "Industry",
+    "source": "axios.com",
+    "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+    "date": "2026-12-05",
+    "description": "Axios reports that the Trump administration, alongside OpenAI and Anthropic, issued coordinated statements to calm fears that AI had broken internet encryption. The messaging stresses that the discovered weaknesses are not exploitable today. The episode highlights growing government involvement in how frontier labs disclose sensitive capability findings.",
+    "score": 7,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "2108053113fff688",
+    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "date": "2026-12-03",
+    "description": "Cognition, maker of the Devin coding agent, raised more than $3 billion at a $78 billion valuation, up from $48 billion in September. The company says its annualized revenue run rate is pacing at $1.4 billion, up from $900 million in September. The round reflects intense investor demand for AI coding agents.",
+    "score": 7,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "744b1142dd0acddc",
+    "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+    "date": "2026-12-04",
+    "description": "F5 agreed to buy Zenity, a startup that inventories enterprise AI agents and blocks actions outside their intended scope, for about $700 million. The deal will be funded with cash and a new loan and is expected to close in early 2027. It extends F5's AI security push after its earlier CalypsoAI and SurePath AI acquisitions.",
+    "score": 6,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "dadeb4efdae313a1",
+    "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
+    "date": "2026-12-06",
+    "description": "Dominican Republic bank Banco Santa Cruz is scaling AI gradually, putting data security and privacy controls in place first. It runs a hybrid setup with on-premises Dell servers for AI models and has been piloting voice AI. The bank plans to introduce human-supervised AI agents with a wider rollout targeted for 2027.",
+    "score": 6,
+    "scraped_at": "2026-12-07"
+  },
+  {
+    "id": "4eb9d67820137ada",
+    "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+    "date": "2026-12-04",
+    "description": "SiliconANGLE examines how cloud providers may use AI agents to automate the large-scale migration of enterprise systems to post-quantum cryptography. The discussion, from AWS re:Invent, comes as AI labs and the NSA push for faster quantum-safe upgrades. Automating code and configuration changes could shorten migrations that would otherwise take years.",
+    "score": 5,
+    "scraped_at": "2026-12-07"
+  }
+]
