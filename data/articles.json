@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T07:41:46.037741+00:00",
+  "updated_at": "2026-12-08T07:41:30.702671+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8229,6 +8229,50 @@
       "description": "SiliconANGLE examines how cloud providers may use AI agents to automate the large-scale migration of enterprise systems to post-quantum cryptography. The discussion, from AWS re:Invent, comes as AI labs and the NSA push for faster quantum-safe upgrades. Automating code and configuration changes could shorten migrations that would otherwise take years.",
       "score": 5,
       "scraped_at": "2026-12-07"
+    },
+    {
+      "id": "61aedf5722772fe2",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "date": "2026-12-06",
+      "description": "Reuters reports the NSA is considering sweeping limits on AI-driven cryptography research, including possible security clearance requirements and restrictions on commercial AI users' ability to find flaws in encryption algorithms. Google, OpenAI and Anthropic have reportedly already paused such work at the agency's request, and the NSA may seek first access to significant code-breaking findings. Critics argue the restrictions would push the research to foreign labs.",
+      "score": 8,
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "id": "a01aee818330be8c",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "vendor": "Anthropic",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-04",
+      "description": "Anthropic published research on how it measures model capabilities to inform the pace of frontier development. The post arrives amid a week of industry attention on capability-driven safeguards, including the joint OpenAI–Anthropic cryptography statements.",
+      "score": 6,
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "id": "4a5576f4779c996e",
+      "title": "How we measure alignment",
+      "vendor": "OpenAI",
+      "source": "openai.com",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "date": "2026-12-03",
+      "description": "OpenAI published a Safety and Alignment post describing how it measures the alignment of its models. It comes as frontier labs face new external auditing commitments under the White House AI accord, with a December 31 deadline to hire outside safety auditors.",
+      "score": 6,
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "id": "c3bd158a0d643b47",
+      "title": "OpenAI and Salesforce expand their partnership",
+      "vendor": "OpenAI",
+      "source": "openai.com",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "date": "2026-12-02",
+      "description": "OpenAI and Salesforce announced an expansion of their existing partnership. The announcement is part of a run of OpenAI enterprise distribution deals this month, following an expanded AWS partnership announced at re:Invent on December 1.",
+      "score": 6,
+      "scraped_at": "2026-12-08"
     }
   ]
 }
