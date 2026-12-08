@@ -1,0 +1,46 @@
+[
+  {
+    "id": "61aedf5722772fe2",
+    "title": "NSA is weighing restrictions on AI-powered cryptography work",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "date": "2026-12-06",
+    "description": "Reuters reports the NSA is considering sweeping limits on AI-driven cryptography research, including possible security clearance requirements and restrictions on commercial AI users' ability to find flaws in encryption algorithms. Google, OpenAI and Anthropic have reportedly already paused such work at the agency's request, and the NSA may seek first access to significant code-breaking findings. Critics argue the restrictions would push the research to foreign labs.",
+    "score": 8,
+    "scraped_at": "2026-12-08"
+  },
+  {
+    "id": "a01aee818330be8c",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "vendor": "Anthropic",
+    "source": "anthropic.com",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "date": "2026-12-04",
+    "description": "Anthropic published research on how it measures model capabilities to inform the pace of frontier development. The post arrives amid a week of industry attention on capability-driven safeguards, including the joint OpenAI–Anthropic cryptography statements.",
+    "score": 6,
+    "scraped_at": "2026-12-08"
+  },
+  {
+    "id": "4a5576f4779c996e",
+    "title": "How we measure alignment",
+    "vendor": "OpenAI",
+    "source": "openai.com",
+    "url": "https://openai.com/index/how-we-measure-alignment/",
+    "date": "2026-12-03",
+    "description": "OpenAI published a Safety and Alignment post describing how it measures the alignment of its models. It comes as frontier labs face new external auditing commitments under the White House AI accord, with a December 31 deadline to hire outside safety auditors.",
+    "score": 6,
+    "scraped_at": "2026-12-08"
+  },
+  {
+    "id": "c3bd158a0d643b47",
+    "title": "OpenAI and Salesforce expand their partnership",
+    "vendor": "OpenAI",
+    "source": "openai.com",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+    "date": "2026-12-02",
+    "description": "OpenAI and Salesforce announced an expansion of their existing partnership. The deal extends the companies' collaboration on bringing OpenAI models into Salesforce's enterprise products, part of a broader run of OpenAI enterprise distribution deals that also included an expanded AWS partnership at re:Invent.",
+    "score": 6,
+    "scraped_at": "2026-12-08"
+  }
+]
