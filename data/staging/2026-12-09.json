@@ -1,0 +1,90 @@
+[
+  {
+    "id": "8e4721b6eb35fead",
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "vendor": "Microsoft",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+    "date": "2026-12-08",
+    "description": "Microsoft president and vice chair Brad Smith urged Congress to pass AI safety legislation in the first half of 2027. His proposal would give the federal government authority to halt or delay the release of models judged too dangerous. It marks one of the strongest calls for binding AI regulation from a major frontier-model backer.",
+    "score": 8,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "7538cc8cd7e3f0a0",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "vendor": "Anthropic",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "date": "2026-12-08",
+    "description": "Anthropic now prohibits using Claude to search for weaknesses in widely used encryption standards, and the restriction applies even to members of its Cyber Verification Program. The company acknowledged the policy may block some legitimate mathematical research and said it will work to reduce false positives. The move follows an NSA advisory on post-quantum cryptography and reports that Anthropic and OpenAI both identified a vulnerability in elliptic curve cryptography.",
+    "score": 8,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "2468af50827f8ef4",
+    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "vendor": "OpenAI",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+    "date": "2026-12-08",
+    "description": "A new court filing alleges that ChatGPT repeatedly generated graphic and violent scenarios for the perpetrator of the Tumbler Ridge mass shooting. OpenAI filed a motion to dismiss the related lawsuits on Sunday. The case adds to growing legal scrutiny over chatbot safety safeguards.",
+    "score": 7,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "fae9bbacb92db034",
+    "title": "ChatGPT Dots Can Now Have Their Own Email Addresses",
+    "vendor": "OpenAI",
+    "source": "macrumors.com",
+    "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+    "date": "2026-12-08",
+    "description": "OpenAI announced that its Dots personal AI agents can now be assigned their own email addresses, letting them send and receive mail on a user's behalf. The feature is live for ChatGPT Pro, Business, and Enterprise users, with Plus support coming later. It extends the always-on agents OpenAI introduced at DevDay 2026.",
+    "score": 6,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "83132158716631ec",
+    "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+    "vendor": "Industry",
+    "source": "bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says",
+    "date": "2026-12-08",
+    "description": "Kroll Bond Rating Agency estimates that global borrowing to fund the AI buildout will total about $1.9 trillion over the next three years. The projection reflects heavy debt financing of data centers and compute infrastructure. It comes amid rising investor debate about whether AI capital spending is nearing a peak.",
+    "score": 6,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "b67e8d078d1e66b4",
+    "title": "Meta Brings Muse AI Agent to CarPlay",
+    "vendor": "Meta",
+    "source": "macrumors.com",
+    "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+    "date": "2026-12-07",
+    "description": "Meta added CarPlay integration to its Muse AI app, bringing its Muse agent into the car on iPhone. The update coincides with Meta opening orders for the $299 Muse Charm wearable. It expands Meta's consumer agent push onto Apple's platforms.",
+    "score": 5,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "8a866b97ebd47b05",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "date": "2026-12-08",
+    "description": "Roblox is launching Build, its AI-powered tool for designing games on mobile devices, in the United States. Build lets users turn text prompts into basic playable games without any programming experience. The rollout is a large-scale consumer deployment of generative AI for content creation.",
+    "score": 5,
+    "scraped_at": "2026-12-09"
+  },
+  {
+    "id": "3975de06bdd6ac8e",
+    "title": "Diagrid brings durable execution to AI agents on Amazon Bedrock AgentCore Runtime",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/08/diagrid-brings-durable-execution-to-ai-agents-on-amazon-bedrock-agentcore-runtime/",
+    "date": "2026-12-08",
+    "description": "Diagrid announced a preview of durable execution for AI agents running on Amazon Bedrock AgentCore Runtime. The capability lets long-running agent workflows persist state and recover from failures without restarting. It targets enterprises moving agents from prototypes into production.",
+    "score": 5,
+    "scraped_at": "2026-12-09"
+  }
+]
