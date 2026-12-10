@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T07:41:38.470963+00:00",
+  "updated_at": "2026-12-10T07:41:16.816951+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8361,6 +8361,105 @@
       "description": "Diagrid announced a preview of durable execution for AI agents running on Amazon Bedrock AgentCore Runtime. The capability lets long-running agent workflows persist state and recover from failures without restarting. It targets enterprises moving agents from prototypes into production.",
       "score": 5,
       "scraped_at": "2026-12-09"
+    },
+    {
+      "id": "3e0755fc39deac5b",
+      "title": "Gemini agent for business expands globally",
+      "vendor": "Google",
+      "source": "blog.google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "date": "2026-12-09",
+      "description": "Sundar Pichai announced a phased global rollout of the Gemini agent for business across web and mobile, including integration into Google Workspace and specialized helper agents called 'minis' in preview. Administrators get a new console to manage agents, models and real-time spend, with a native desktop app coming soon.",
+      "score": 8,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "a4c35fab6bd01039",
+      "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+      "vendor": "Google",
+      "source": "axios.com",
+      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "date": "2026-12-09",
+      "description": "Google's Gemini business agent can now use third-party models: admins can enable Anthropic's Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models arriving in preview next week. The agent can automatically select which model to use depending on the task.",
+      "score": 7,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "b030d215df11278f",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "vendor": "OpenAI",
+      "source": "openai.com",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "date": "2026-12-09",
+      "description": "OpenAI is rolling out in-chat warnings, conversation endings and temporary 24-hour account pauses for personal ChatGPT users who appear fixated on violence, developed with violence-prevention group Moonshot. The company says accounts with the protections sent 43% fewer messages indicating risk of harm to others; the move follows a court filing about ChatGPT's role in the Tumbler Ridge shooting.",
+      "score": 7,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "2670c3e2248ec0f9",
+      "title": "JPMorgan Launches AI Lab to Develop Foundation Models for Market Forecasting",
+      "vendor": "Industry",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
+      "date": "2026-12-09",
+      "description": "JPMorgan has launched an AI Market Lab to build large foundation models for market forecasting, the kind of machine-learning systems typically used by proprietary trading firms. The move is a notable example of a major bank training its own models rather than relying solely on vendor AI.",
+      "score": 7,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "30f88ba2883c0dd4",
+      "title": "Claude's new explore page will let you find artifacts created by your colleagues",
+      "vendor": "Anthropic",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "date": "2026-12-09",
+      "description": "Anthropic launched an Explore page in Claude where users can discover and adapt artifacts built by colleagues within their organization. The feature is in beta and available worldwide except in the EU and the U.K.",
+      "score": 6,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "e4763cf45753e046",
+      "title": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+      "vendor": "Meta",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "date": "2026-12-09",
+      "description": "Meta is expanding its Muse AI agent to Messenger and Facebook, saying more than 10 million people already use it. The launch landed the same day Google introduced its 'minis' helper agents, intensifying the consumer agent race.",
+      "score": 6,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "92e928ac994e25e5",
+      "title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
+      "vendor": "Industry",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+      "date": "2026-12-10",
+      "description": "Fitch Ratings warned that the rapid growth of debt financing for AI infrastructure is raising the risk that losses could spread across financial markets. The warning adds to growing scrutiny of how the data center buildout is being funded.",
+      "score": 6,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "b3484d8648d0b1d8",
+      "title": "McKinsey just put a number on AI deflation: $12 trillion up for grabs, and history says customers, not companies, keep about 98% of it",
+      "vendor": "Industry",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
+      "date": "2026-12-10",
+      "description": "A McKinsey analysis estimates AI could put as much as $12 trillion of value at stake across the U.S. economy by 2035. Drawing on historical technology shifts, it argues most of that value will flow to customers through lower prices rather than to the companies deploying AI.",
+      "score": 6,
+      "scraped_at": "2026-12-10"
+    },
+    {
+      "id": "183a1b49794d5339",
+      "title": "OpenAI's Greg Brockman takes a shot at Meta's free Muse: Dots runs on a 'much more powerful model'",
+      "vendor": "OpenAI",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/08/openai-greg-brockman-meta-muse-free-dots-more-powerful-model-brainstorm-ai/",
+      "date": "2026-12-08",
+      "description": "Speaking at Fortune's Brainstorm AI, OpenAI president Greg Brockman defended the $20-per-month pricing of its Dots agent against Meta's free Muse, saying Dots runs on a much more powerful model. The exchange highlights diverging monetization strategies for consumer AI agents.",
+      "score": 5,
+      "scraped_at": "2026-12-10"
     }
   ]
 }
