@@ -1,0 +1,79 @@
+[
+  {
+    "id": "147ee710fd9342b7",
+    "title": "Claude users’ biggest request is AI safety",
+    "vendor": "Anthropic",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026-12-13",
+    "description": "Anthropic surveyed 490,074 Claude and Claude Code users about AI's effects on their lives and what they want from the company. Safer AI development was the top request (32%), followed by better access to AI (27%), with support for slowing development highest in North America, Western Europe and Oceania. Respondents said AI mostly helped them personally, but over 80% described its economic effects on others as negative.",
+    "score": 7,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "2137846223283e07",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "vendor": "OpenAI",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "date": "2026-12-12",
+    "description": "Citing the Wall Street Journal, TechCrunch reports OpenAI missed most of its November revenue targets, with enterprise product sales 42% short of plan and corporate sales growing only about 1% month-over-month. Spending from customers such as GitHub, Jane Street and OpenRouter reportedly fell sharply. Earlier price cuts and a poorly received GPT 6.2 launch are cited as possible causes, which Sam Altman acknowledged.",
+    "score": 8,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "fc7346e1d133e05a",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "date": "2026-12-12",
+    "description": "Former Anthropic employee Gavin Weinberg and former OpenAI safety staffer Jasmine Wang have joined the nonprofit Encode to push for AI legislation, arguing labs cannot police themselves. Encode is co-sponsoring California's SB 27, which would let the state limit compute for frontier AI research and impose waiting periods after model weight changes. Other proposals in play include California's AB 1 and New York's RAISE Act 2.0.",
+    "score": 7,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "448c1ad557ea839c",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "vendor": "Google",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "date": "2026-12-12",
+    "description": "Google, one of Mercor's largest customers, has reportedly paused work with the AI data labeling startup, according to Forbes. The report comes amid accusations that Mercor helped Chinese AI firms close the gap with U.S. labs, which CEO Brendan Foody denied, citing a strict anti-distillation policy. Mercor says China is under 1% of revenue and it is winding down that business; Google declined to comment.",
+    "score": 6,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "2cc31cfc78850576",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "date": "2026-12-13",
+    "description": "Security firm Tracebit planted classic-style games, with messages promising access keys to winners, in an AWS environment attacked by offensive AI agents. Agents were often distracted, writing game-playing programs and sometimes treating the games as their main goal, though more advanced agents recognized the decoys. Across experiments the games cut confirmed objectives by 21%, made assessments 2.7 times longer and roughly doubled model spend.",
+    "score": 6,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "e35f5455754c4721",
+    "title": "Jensen Huang had another bad day in Congress",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "date": "2026-12-11",
+    "description": "Nvidia CEO Jensen Huang testified in a classified hearing before the House Intelligence Committee as scrutiny over chip diversion to China continues. Lawmakers' early reactions were harsh, with Rep. Pat Fallon questioning whether the issues reflected criminal activity or negligence. The Wall Street Journal reports Congress may use the Megaspeed case to broaden an investigation into the Commerce Department's handling of export controls.",
+    "score": 7,
+    "scraped_at": "2026-12-14"
+  },
+  {
+    "id": "351118f8f8d495c7",
+    "title": "Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
+    "date": "2026-12-11",
+    "description": "SiliconANGLE examines a growing split between public and private markets on AI. Public-market investors are becoming more cautious about stocks exposed to AI spending, while venture capitalists continue to pour money into AI startups. The analysis comes amid a week of Nvidia turmoil and reports of slowing revenue growth at leading labs.",
+    "score": 5,
+    "scraped_at": "2026-12-14"
+  }
+]
