@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T07:36:54.558443+00:00",
+  "updated_at": "2026-12-15T07:36:47.151834+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8636,6 +8636,83 @@
       "description": "SiliconANGLE examines a growing split between public and private markets on AI. Public-market investors are becoming more cautious about stocks exposed to AI spending, while venture capitalists continue to pour money into AI startups. The analysis comes amid a week of Nvidia turmoil and reports of slowing revenue growth at leading labs.",
       "score": 5,
       "scraped_at": "2026-12-14"
+    },
+    {
+      "id": "025a559b3b58a01e",
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "vendor": "OpenAI",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-14",
+      "description": "OpenAI launched Skydive, a ChatGPT desktop feature that lets users operate their Mac by voice or text, with the model seeing the screen, clicking, typing and moving across apps. OpenAI says it is far faster than its previous computer-use capabilities and pauses for review before sensitive actions such as sending messages or deleting files. It is rolling out to Pro and Business Premium users, with Windows support coming later.",
+      "score": 9,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "5bf8d4198d886c33",
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "vendor": "Google",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "date": "2026-12-14",
+      "description": "Google rolled out a redesigned consumer Gemini agent that can make phone calls, shop and sign into websites on a user's behalf. The agent is launching for free in the U.S., Canada, Australia and South Korea. Gemini Live's voice mode is also moving to a new Gemini 4 Live model.",
+      "score": 8,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "a70dd1ae3b64880a",
+      "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "date": "2026-12-15",
+      "description": "Nvidia has paused shipments of several export-compliant AI chips to Chinese customers, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to people familiar with the matter. The sources did not say why the halt was put in place or how long it would last. The move reverses Nvidia's long-held strategy of designing chips specifically to keep selling into China.",
+      "score": 8,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "8a0892b98344df36",
+      "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+      "vendor": "Apple",
+      "source": "9to5mac.com",
+      "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+      "date": "2026-12-14",
+      "description": "Apple released Xcode 27.3, which adds GitHub Copilot as an option in its built-in coding assistant alongside existing Claude and Gemini integrations. The update also expands Xcode's agentic coding tools and skills. Xcode 27.3 requires macOS Tahoe 26.6 or later, and GitHub supports all Copilot plans in the IDE.",
+      "score": 6,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "2ef626979ac9c336",
+      "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation",
+      "date": "2026-12-14",
+      "description": "Database company ClickHouse raised $500 million at a $25 billion valuation. The round reflects continued investor appetite for data infrastructure that underpins AI and analytics workloads. It adds to a wave of $100 million-plus rounds in the AI ecosystem this month.",
+      "score": 6,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "9659f4d373095724",
+      "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+      "vendor": "Apple",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "date": "2026-12-14",
+      "description": "Apple's iOS 27.3 update brings new Siri AI features, but the company said Siri Recap and Live Rewind will not ship with it. Apple is delaying the public release of the two features while it continues refining them. The delay adds to a pattern of staggered rollouts for Apple's AI capabilities.",
+      "score": 5,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "199741e52e884c03",
+      "title": "How Asia's manufacturing supply chains could help it beat the U.S. in physical AI",
+      "vendor": "Industry",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/15/asia-physical-ai-boom-chatbots",
+      "date": "2026-12-15",
+      "description": "Fortune argues that Asia's manufacturing base and hardware supply chains could give the region an edge over the U.S. in physical AI and robotics. The piece cites Smart Analytics Global data showing Chinese vendors shipped over 97% of the world's humanoid robots in the first half of 2026. It contrasts this with the U.S. lead in chatbot and foundation-model software.",
+      "score": 4,
+      "scraped_at": "2026-12-15"
     }
   ]
 }
