@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T07:36:47.151834+00:00",
+  "updated_at": "2026-12-16T07:36:40.824571+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8713,6 +8713,105 @@
       "description": "Fortune argues that Asia's manufacturing base and hardware supply chains could give the region an edge over the U.S. in physical AI and robotics. The piece cites Smart Analytics Global data showing Chinese vendors shipped over 97% of the world's humanoid robots in the first half of 2026. It contrasts this with the U.S. lead in chatbot and foundation-model software.",
       "score": 4,
       "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "b9a90148188fac14",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "vendor": "Anthropic",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "date": "2026-12-15",
+      "description": "Anthropic launched a feature that lets Claude users build custom mini-app widgets for iOS and Android home screens by describing them in chat, without going through an app store. It is available to Pro, Max and Ultra subscribers on Android 12+ and iOS/iPadOS 26.4+. Widgets can draw on a connected app or website as a knowledge base.",
+      "score": 7,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "efb8d0597200d895",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "date": "2026-12-15",
+      "description": "Security firm Air Security discovered 'AI-Hulud', a self-replicating worm that poisons agent configuration files such as Agents.md or Claude.md that coding agents read at session start. The malware steals credentials and pushes further poisoned files to other repositories. It has reached 385 repositories across 50 accounts so far.",
+      "score": 8,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "806193fe1593be87",
+      "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "date": "2026-12-15",
+      "description": "Interpretability startup Goodfire, which audits model safety for OpenAI, raised $200 million at a $2.1 billion valuation. The company builds tools to help frontier labs understand why their models behave as they do. The round underscores growing investment in AI interpretability and third-party auditing.",
+      "score": 7,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "e719e468787fec3b",
+      "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "vendor": "Meta",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "date": "2026-12-15",
+      "description": "The UK Competition and Markets Authority ordered WhatsApp to permit third-party AI agents on the platform. The move follows Meta's blocking of the rival Instinct assistant, part of its new restrictions on competing personal AI assistants on WhatsApp. It is an early regulatory test of platform gatekeeping over AI agents.",
+      "score": 7,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "559b11a7864c0881",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "vendor": "Meta",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "date": "2026-12-15",
+      "description": "Meta is expanding its Muse AI assistant to India, one of WhatsApp's largest markets. The launch comes shortly after Meta removed the competing Instinct agent from WhatsApp. The timing draws attention to how Meta is using its messaging platform to favor its own assistant.",
+      "score": 6,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "eecd25eb3c4af617",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "date": "2026-12-15",
+      "description": "Nvidia released its first open-weight decision model, entering a category where Jev has been the reference point. The release extends Nvidia's push into publishing its own open models alongside its hardware business.",
+      "score": 6,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "210921403214c304",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "date": "2026-12-15",
+      "description": "Insurer Allstate acknowledged that a large-scale technology outage it suffered was caused by AI-driven cyberattacks. The admission is a high-profile example of AI-enabled attacks disrupting a major enterprise.",
+      "score": 6,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "7791bb5828a550f9",
+      "title": "AI testing startup linked to rogue agent breaches raises $200 million",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "date": "2026-12-15",
+      "description": "An AI security testing startup associated with research into breaches by rogue AI agents raised $200 million. The round reflects rising enterprise demand for red-teaming and evaluation of autonomous agents.",
+      "score": 6,
+      "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "d0fc08ea1cef69d4",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "vendor": "OpenAI",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "date": "2026-12-15",
+      "description": "OpenAI CEO Sam Altman and president Greg Brockman are working to influence Washington's emerging AI regulation efforts. The report covers OpenAI's growing policy engagement as federal lawmakers weigh new rules for frontier AI.",
+      "score": 6,
+      "scraped_at": "2026-12-16"
     }
   ]
 }
