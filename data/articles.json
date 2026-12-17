@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T07:36:40.824571+00:00",
+  "updated_at": "2026-12-17T07:36:24.123581+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -8812,6 +8812,105 @@
       "description": "OpenAI CEO Sam Altman and president Greg Brockman are working to influence Washington's emerging AI regulation efforts. The report covers OpenAI's growing policy engagement as federal lawmakers weigh new rules for frontier AI.",
       "score": 6,
       "scraped_at": "2026-12-16"
+    },
+    {
+      "id": "3c21eefd68205009",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "vendor": "Google",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "date": "2026-12-16",
+      "description": "Google launched Titanium, a frontier model specialized for cybersecurity, initially available only to select partners. Google says partners uncovered more than 100 zero-day vulnerabilities within 48 hours of testing. The release puts Google squarely in the race among frontier labs to ship dedicated cyber-defense models.",
+      "score": 9,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "45f16bc93b5dbe41",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "vendor": "Microsoft",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "date": "2026-12-17",
+      "description": "Microsoft and Amazon joined six other tech companies in a voluntary White House AI safety pact. Signatories commit to internal AI safety teams, independent audits and board-level oversight. Microsoft had earlier urged Congress to pass AI safety legislation in the first half of 2027.",
+      "score": 7,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "b7d43a5b0a048208",
+      "title": "OpenAI's latest round remains unfilled as investors see Anthropic as a safer bet",
+      "vendor": "OpenAI",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "date": "2026-12-16",
+      "description": "Fortune reports that OpenAI's latest funding round remains unfilled, citing investors and former employees. The report links the difficulty to missed revenue targets and a poorly received model release. Investors are increasingly viewing the now-public Anthropic as the safer bet.",
+      "score": 7,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "fbae1bb278ce51c4",
+      "title": "State AGs say they don't need new laws to rein in frontier AI",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "2026-12-16",
+      "description": "Four state attorneys general, including New Mexico and Rhode Island, sued major AI developers such as Alphabet, Anthropic, OpenAI and Meta under existing negligence and public nuisance law. They ask a federal judge to halt high-risk model releases until safety is independently verified. Anthropic said it disagrees with the claims.",
+      "score": 8,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "dcddb41b1adb78ee",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "vendor": "Apple",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "date": "2026-12-16",
+      "description": "Apple is introducing daily limits on advanced Siri and Apple Intelligence requests with iOS 27.3, with higher allowances for paid iCloud+ tiers. In testing, the free daily allowance for advanced Siri requests reportedly fell sharply. The move signals the rising compute cost of on-demand AI features at Apple's scale.",
+      "score": 7,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "c6e7569e64e0a9b6",
+      "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools",
+      "vendor": "Google",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
+      "date": "2026-12-16",
+      "description": "Google agreed to a $1 billion settlement with the FTC over children's privacy claims. Schools will be able to use a version of Search without AI Overviews, AI Mode or Lens, and parents can apply the same setting to home accounts. The deal is one of the largest regulatory actions touching consumer AI features to date.",
+      "score": 7,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "f84e85a74b183b04",
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "date": "2026-12-16",
+      "description": "Hakeem Jeffries unveiled an AI 'bill of rights' outlining House Democrats' priorities for the next Congress. The plan covers safety, data centers, cybersecurity and worker protections, and calls for pre-deployment review of frontier models. A resolution vote is planned early in the 120th Congress.",
+      "score": 6,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "cde4124590239b2e",
+      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "vendor": "Meta",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "2026-12-16",
+      "description": "Meta added Muse Image 2 and Muse Video 2 to its Muse consumer agent app, enabling image and video generation. The update expands Muse beyond chat and task assistance into media creation. It arrives as Meta pushes Muse into new markets following its WhatsApp distribution disputes.",
+      "score": 6,
+      "scraped_at": "2026-12-17"
+    },
+    {
+      "id": "6680f7de079840e5",
+      "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+      "date": "2026-12-16",
+      "description": "UK lab Macrocosmos, working with Verda Cloud, trained a 30-billion-parameter model using only off-peak GPU capacity. The company reports results comparable to conventional continuous training. The approach points to cheaper ways of using idle data center compute for model training.",
+      "score": 5,
+      "scraped_at": "2026-12-17"
     }
   ]
 }
