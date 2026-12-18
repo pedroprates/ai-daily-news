@@ -1,0 +1,68 @@
+[
+  {
+    "id": "82c960500bae17b2",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "vendor": "Google",
+    "source": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "date": "2026-12-16",
+    "description": "Google released two new voice models, Gemini Live 1 and Gemini Live Duplex 1, the latter being its first full-duplex model that can see, listen and talk at the same time and interject mid-conversation. Google says Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index and costs 9 cents per minute of audio. Both are available in Google AI Studio and via the Live Interactions API.",
+    "score": 8,
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "id": "628f07185602d7a6",
+    "title": "Meta's Muse wants to be the voice of your app",
+    "vendor": "Meta",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+    "date": "2026-12-17",
+    "description": "Meta added Muse Realtime Voice, the speech-to-speech model that has powered its Muse assistant since launch, to its developer API. The move lets third-party developers build voice agents on the same model, putting Meta in direct competition with OpenAI and Google's realtime voice offerings.",
+    "score": 7,
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "id": "e0455a1d4f9469bb",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "vendor": "Meta",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "date": "2026-12-16",
+    "description": "Meta is rolling out its Muse AI agent to its AI glasses, initially as a beta for users in the United States. The launch extends Muse beyond Meta's apps and messaging surfaces onto wearable hardware.",
+    "score": 5,
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "id": "d21a941acf2effb8",
+    "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+    "date": "2026-12-17",
+    "description": "Perplexity launched a coding agent and CLI aimed at developers using Claude Code, Cursor and OpenAI's Codex, letting them import their SSH configurations, MCP servers and skills. The company says Perplexity CLI ranks first on the Artificial Analysis Coding Agent Index v2.1 with a score of 60.2, marking a significant pivot beyond search.",
+    "score": 7,
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "id": "4fcb1421a879e63f",
+    "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
+    "date": "2026-12-17",
+    "description": "Solid raised $6 million to build autonomous AI agents for business process automation. The startup uses forward-deployed engineers to integrate agents into customers' existing workflows, delivering first automations within weeks. The article cites McKinsey data showing 40% of $1B+ revenue companies are scaling agents in at least one function, up from 27% a year earlier.",
+    "score": 6,
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "id": "8383077dd2b259cf",
+    "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
+    "date": "2026-12-15",
+    "description": "Creatio introduced an AI Accelerator that uses agents to handle much of the work of enterprise software implementation. The company claims it can speed deployments up to tenfold compared with traditional approaches, and will sell it as an add-on subscription tiered by user count.",
+    "score": 5,
+    "scraped_at": "2026-12-18"
+  }
+]
