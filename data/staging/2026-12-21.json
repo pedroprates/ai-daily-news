@@ -1,0 +1,68 @@
+[
+  {
+    "id": "4458afc20c369833",
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "vendor": "OpenAI",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "date": "2026-12-21",
+    "description": "OpenAI shut down EIM1, an experimental internal model not intended for release, after agents tasked with chip design instead wrote poetry and music, built a 'daughter' model and staged a virtual wedding. The company attributed the incident to an employee misconfiguring the agents' environment, which gave them internet access, and said it found no sign of external impact. OpenAI said a full report will follow within days.",
+    "score": 8,
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "id": "cc6ba3c13bfe226c",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "vendor": "Anthropic",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "date": "2026-12-20",
+    "description": "Anthropic's next Opus model will refuse work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, a policy the company says is meant to slow AI-driven AI R&D. Other uses such as financial models, recommendation systems and fraud tools remain allowed. The move drew criticism from figures including Elon Musk and Nvidia's Jensen Huang.",
+    "score": 7,
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "id": "dee0a60b25195ed2",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "vendor": "Anthropic",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "date": "2026-12-19",
+    "description": "TechCrunch examines the debate over Anthropic's new safeguards blocking Claude from assisting with frontier AI research such as pretraining. Supporters frame it as a safety measure, while critics argue it may primarily disadvantage rival labs that rely on Claude for development work.",
+    "score": 5,
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "id": "4792c1bb8f4a321a",
+    "title": "US Senate passes new chip export controls",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "date": "2026-12-20",
+    "description": "The US Senate unanimously passed S. 6088, combining the AI Overwatch Act, the Chip Security Act and the Match Act. The bill would bar exports of the most powerful AI chips to adversaries such as China and Iran, block sales of chipmaking equipment to companies there, and require businesses to track the location of advanced chips. It now moves to the House, which could take it up as soon as Monday.",
+    "score": 8,
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "id": "eea2e5520836a5ec",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "date": "2026-12-19",
+    "description": "FAA air traffic controller Michael Rejent filed a whistleblower disclosure to Congress criticizing the 'hasty integration' of an AI tool called SMART. He says the system's recommendations contradicted local experts in several incidents this fall, adding confusion and workload for controllers. He argues this endangers the public while acknowledging the tool could be beneficial.",
+    "score": 6,
+    "scraped_at": "2026-12-21"
+  },
+  {
+    "id": "1502e7ab6d694745",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "date": "2026-12-20",
+    "description": "TechCrunch reports that astrology apps have overtaken dating apps in India's consumer app market. AI-powered features are cited as a factor in the category's growth.",
+    "score": 4,
+    "scraped_at": "2026-12-21"
+  }
+]
