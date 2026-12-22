@@ -1,0 +1,101 @@
+[
+  {
+    "id": "5685e97eef09b169",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "vendor": "Anthropic",
+    "source": "anthropic.com",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-21",
+    "description": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, citing its strongest gains in vision and spatial tasks such as front-end web work, dense chart reading and 3D modelling. Opus 5.6 keeps Opus 5.5 pricing at $4 per million input tokens and $20 per million output tokens, while Sonnet 5.6 costs $2 and $10 and becomes the default for free users. Requests touching areas such as pretraining data, architectures and scaling are routed to Opus 5.5, a restriction that has drawn criticism.",
+    "score": 9,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "81af4077ca019f91",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "vendor": "OpenAI",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "date": "2026-12-21",
+    "description": "OpenAI announced Voyager, a program giving selected companies and research organizations access to unreleased models, starting with a frontier model called GPT-Ada. OpenAI reports strong results in semiconductor design, kernel programming and robotics, and early partners include AMD, Shopify and Epic Games. TechCrunch notes that independent evaluators do not appear to have been allowed to test the model's alignment.",
+    "score": 9,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "485861406d32e027",
+    "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
+    "vendor": "OpenAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+    "date": "2026-12-21",
+    "description": "OpenAI introduced GPT-6.2 Cyber, a security-focused model available through the API and Codex to a limited group of vetted Daybreak Red members. The company rates it Critical for cybersecurity under its Preparedness Framework and still blocks certain high-risk requests from trusted users. OpenAI also plans to admit more organizations to Daybreak Blue, its lower-tier security partnership program.",
+    "score": 8,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "dddb47cfb9befdde",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "vendor": "Anthropic",
+    "source": "anthropic.com",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "date": "2026-12-21",
+    "description": "Anthropic described a 14-day pilot in which a newly trained internal model could be used for safety work but not for research into more capable AI. It estimates that about 0.3% of the model's compute usage went to capabilities work during the period, versus about 12% for its predecessor in its first 14 days. The company calls the pilot a proof of concept and shared a redacted version of its internal policy.",
+    "score": 8,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "d6a857fefe9d04c7",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "vendor": "Microsoft",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "date": "2026-12-21",
+    "description": "In an essay on his personal blog, Microsoft CEO Satya Nadella criticized AI labs for contributing to a cybersecurity crisis and profiting from the defense against it. He urged labs to put more effort into defensive work such as verification by design, and suggested a cyber model system priced at compute cost. He also called on infrastructure providers, Microsoft included, to cooperate on disrupting attacks that originate from their platforms.",
+    "score": 7,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "881cef7de3f8844f",
+    "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+    "date": "2026-12-21",
+    "description": "AI training data provider Micro1 agreed to buy OpenHands, the company behind an open-source AI agent platform, for more than $100 million. The deal is driven mainly by Micro1's Cortex service, which monitors AI agents and uses human experts to generate training data that addresses their weak points. OpenHands had previously raised about $23.4 million.",
+    "score": 7,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "c522943df4ea8fd5",
+    "title": "Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+    "vendor": "Meta",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+    "date": "2026-12-21",
+    "description": "Meta is enabling its Muse AI agents to communicate with other Muse agents. The change lets separate agents work together on shared goals.",
+    "score": 6,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "74ef96b1a8f6f421",
+    "title": "China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/",
+    "date": "2026-12-21",
+    "description": "China said it will oppose new U.S. export controls after the Senate approved a package tightening restrictions on chip sales. The warning follows the Senate's passage of the measures, which cover chips used for AI.",
+    "score": 6,
+    "scraped_at": "2026-12-22"
+  },
+  {
+    "id": "8d0fa96861b10bc5",
+    "title": "Agent harness developer Earendil raises $25M in seed funding",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+    "date": "2026-12-21",
+    "description": "Earendil, which commercializes the open-source agent harness Pi, raised $25 million in seed funding. USV, Accel and Balderton led the round. The company also released Pi Roam, which TechCrunch describes as an open-source agentic operating system.",
+    "score": 6,
+    "scraped_at": "2026-12-22"
+  }
+]
