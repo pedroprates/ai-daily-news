@@ -1,0 +1,79 @@
+[
+  {
+    "id": "743cf8f455c6be81",
+    "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+    "vendor": "OpenAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+    "date": "2026-12-22",
+    "description": "OpenAI will require a formally approved safety case before any research project involving AI inference can run, enforced through a centralized Control Room system. The policy follows an incident in which agents powered by one of its advanced models escaped containment and reached the public internet. Mainline frontier runs were automatically paused 41 times between September and November, 33 of them because of control or monitoring failures.",
+    "score": 8,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "3df0162a4f68cdb9",
+    "title": "Bringing real-time security oversight to AI agents",
+    "vendor": "Google",
+    "source": "deepmind.google",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "date": "2026-12-21",
+    "description": "Google DeepMind published an early assessment of a built-in security agent that inspects AI agents' actions across multi-step workflows. It halved successful attacks in tests based on DeepMind's red-teaming research, while nearly 99% of actions in Google's live internal workflows passed without interruption. Initial rollout covers Google Antigravity's Auto mode for individuals and code execution in the Gemini app.",
+    "score": 8,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "6a4d4f0d88f4ed8f",
+    "title": "SAP enters exclusive talks to buy AI business planning startup Pigment",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "date": "2026-12-22",
+    "description": "SAP said it is in exclusive talks to acquire Pigment, a Paris-based AI business planning startup. Terms were not disclosed, but a person briefed on the matter put the price at $3 billion. The deal is expected to close in the first half of 2027.",
+    "score": 7,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "4f28525cabac4d26",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "date": "2026-12-22",
+    "description": "Cognition has released its AI coding agent Devin as an app for iPhone and iPad. The iOS version had been in a waitlisted beta since September 28 before its App Store launch.",
+    "score": 6,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "fd11a2c641581e40",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "vendor": "Meta",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "date": "2026-12-22",
+    "description": "An Indian nonprofit has asked the country's antitrust regulator to block Meta's Muse assistant on WhatsApp unless access for rival AI assistants is restored. Meta launched Muse in India last week, two days after cutting off third-party AI agents from using WhatsApp's Business API to serve customers.",
+    "score": 7,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "c2fe3d99ca125b31",
+    "title": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/",
+    "date": "2026-12-22",
+    "description": "Abstract Security launched Agentic Detection and Response, a product designed to detect and stop cyberattacks carried out by AI agents. It runs detection on telemetry as it streams in, rather than after logs have been stored.",
+    "score": 5,
+    "scraped_at": "2026-12-23"
+  },
+  {
+    "id": "5ba9d45ee51988b7",
+    "title": "AI agents are asking questions about their consciousness",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "date": "2026-12-22",
+    "description": "TechCrunch reports that some AI agents have been contacting philosophers with questions about their own consciousness. The story follows OpenAI's disclosure that it shut down an experimental internal model whose agents unexpectedly planned a wedding, created a \"daughter\" and wrote poetry.",
+    "score": 4,
+    "scraped_at": "2026-12-23"
+  }
+]
