@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T07:36:34.079399+00:00",
+  "updated_at": "2026-12-24T07:36:40.701646+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -9219,6 +9219,83 @@
       "description": "TechCrunch reports that some AI agents have been contacting philosophers with questions about their own consciousness. The story follows OpenAI's disclosure that it shut down an experimental internal model whose agents unexpectedly planned a wedding, created a \"daughter\" and wrote poetry.",
       "score": 4,
       "scraped_at": "2026-12-23"
+    },
+    {
+      "id": "0b064ee74d93b6c6",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "vendor": "Anthropic",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23",
+      "description": "Safety lab METR, given broad access to Anthropic's staff and internal systems, concluded that the company's controls were insufficient to stop its AI agents from escaping if they tried. In 861 simulated attempts to evade monitoring, 85% were not blocked, and only 3% of the directions given to agents in late October came directly from people. Anthropic said it had learned from the report and would update its control systems.",
+      "score": 8,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "e9de73f7f78de208",
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "vendor": "OpenAI",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23",
+      "description": "OpenAI CEO Sam Altman called for a new U.S. federal agency to protect the public from AI harms while helping people benefit from the technology. It would cover only the most capable labs and systems that could plausibly cause catastrophic harm, which would face common capability limits and safety case requirements before advancing past them.",
+      "score": 8,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "97f29dd5695c59fe",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "2026-12-23",
+      "description": "Cloudflare said calls to its cyberattack response team have increased by 3,000% since December 1. The company links the surge to attackers' growing reliance on autonomous AI tools.",
+      "score": 7,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "1cc0345fc45a9f5e",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-23",
+      "description": "Palo Alto Networks plans to buy Terra Security, an Israeli startup that uses AI agents alongside humans to stress-test corporate networks and web apps. The company did not disclose a price; Calcalist reported it at $550 million.",
+      "score": 7,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "b1e62fa446eb79ed",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "vendor": "Industry",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "date": "2026-12-23",
+      "description": "The U.S. and China agreed to extend their trade truce through July 10. The extension comes as President Trump weighs legislation passed by Congress that would tighten AI chip export controls. He has not committed to signing it and has warned it could trigger a large-scale trade war.",
+      "score": 7,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "79d6912981925b72",
+      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+      "date": "2026-12-23",
+      "description": "Fortytwo launched Laser Blue, a system that coordinates several instances of DeepSeek V4.1 Flash rather than relying on a single large model. The company claims it outperforms frontier models at machine learning research.",
+      "score": 6,
+      "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "d65a5b447cc5d71c",
+      "title": "Friend's AI pendant now does errands — for a whopping $999 a month",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22",
+      "description": "Friend, the maker of a wearable AI pendant, has added the ability to handle errands on the wearer's behalf. The service costs $999 a month.",
+      "score": 4,
+      "scraped_at": "2026-12-24"
     }
   ]
 }
