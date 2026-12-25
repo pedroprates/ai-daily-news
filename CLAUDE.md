@@ -79,7 +79,7 @@ python -m http.server 8000 -d build       # Preview at localhost:8000
 
 ## Critical context for Claude Code
 
-- Site: `https://prates.fyi` (CloudFront → S3 bucket `prates-fyi-bucket`)
+- Site: `https://prates.fyi` (CloudFront → S3 bucket `prates-fyi-news`)
 - AWS region: `us-east-1`
 - IAM role for deploys: `PratesFyiDeployRole` (assumed via OIDC, no static keys)
 - Solo maintainer, public repo — history of AI news scrapes is part of the artifact

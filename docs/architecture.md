@@ -179,12 +179,12 @@ Public GitHub repo. Contains:
 3. Re-run validate (defense in depth)
 4. Render templates → `./build/`
 5. Configure AWS credentials via OIDC (assume `PratesFyiDeployRole`)
-6. `aws s3 sync ./build/ s3://prates-fyi-bucket --delete`
+6. `aws s3 sync ./build/ s3://prates-fyi-news --delete`
 7. `aws cloudfront create-invalidation --distribution-id $DIST_ID --paths "/*"`
 
 ### 4.4 AWS
 
-- **S3 bucket** `prates-fyi-bucket`: private, served only via CloudFront (OAC).
+- **S3 bucket** `prates-fyi-news`: private, served only via CloudFront (OAC).
 - **CloudFront distribution** at `prates.fyi`. Default behavior caches HTML for short TTL (e.g., 5 min) to reduce invalidation needs; static assets cached aggressively with versioned filenames.
 - **IAM role** `PratesFyiDeployRole`: assumed via OIDC federation. Trust policy locked to this repo's `main` branch. Permissions policy scoped to one bucket + one distribution..
 
