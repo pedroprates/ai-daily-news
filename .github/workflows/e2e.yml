@@ -1,0 +1,45 @@
+name: E2E
+
+# Runs only on pull requests that can change how the site looks or behaves.
+# The daily data commits go straight to main, so they never trigger it.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'templates/**'
+      - 'static/**'
+      - 'scripts/**'
+      - 'e2e/**'
+      - 'requirements*.txt'
+      - '.github/workflows/e2e.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements-e2e.txt
+          playwright install --with-deps chromium
+
+      - name: Run end-to-end tests
+        run: pytest e2e
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: e2e/screenshots/
+          retention-days: 14

@@ -19,3 +19,6 @@ backup.sh
 **/.claude/worktrees/*
 **/.playwright-mcp/*
 
+
+# E2E screenshots
+e2e/screenshots/
