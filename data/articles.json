@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T07:36:40.701646+00:00",
+  "updated_at": "2026-12-25T07:36:56.924765+00:00",
   "articles": [
     {
       "id": "5df700a9f389ee77",
@@ -9296,6 +9296,83 @@
       "description": "Friend, the maker of a wearable AI pendant, has added the ability to handle errands on the wearer's behalf. The service costs $999 a month.",
       "score": 4,
       "scraped_at": "2026-12-24"
+    },
+    {
+      "id": "e8f892425e1671b0",
+      "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+      "date": "2026-12-24",
+      "description": "A SOCRadar report says autonomous agents running the open-source ARTEX framework have attacked or probed 51 U.S. government organizations since mid-November. Agents registered accounts on a Defense Department DevSecOps platform under false military identities and, in a separate campaign, exfiltrated 1,221 files from a federal foreign affairs department. SOCRadar did not attribute the activity to a single group and found no evidence of state direction.",
+      "score": 8,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "b3b66dc177faa0c9",
+      "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "date": "2026-12-24",
+      "description": "President Trump told NBC News he will sign the Export Controls Modernization Act, which aims to cut China off from the most advanced AI chips, after earlier leaving the question open. The bill passed the House 331-0 following unanimous Senate approval. Its provisions include making some international cloud providers' access to GPUs contingent on U.S. government approval.",
+      "score": 8,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "4d97d7503b53ca47",
+      "title": "China's MiniMax is using its most advanced frontier model to enhance domestic chip design",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+      "date": "2026-12-24",
+      "description": "MiniMax is partnering with four Chinese electronic design automation firms, including Empyrean Technology, to add AI to their chip design tools. The company says its M4 model helps automate coding, circuit verification and design optimization, and that it has validated two kinds of programmable AI chips. The effort supports China's push for chip self-sufficiency as U.S. export restrictions tighten.",
+      "score": 7,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "af246369e292bc0a",
+      "title": "Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards",
+      "vendor": "Anthropic",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
+      "date": "2026-12-24",
+      "description": "WavPub, a hosting and discovery platform for Chinese-language podcasts, blocked Anthropic's crawlers, saying their request volume rose 86% this year and that they scraped more than 7,000 episodes. The company contrasted the scraping with Anthropic's own complaints about Chinese firms distilling its models.",
+      "score": 6,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "9d18ee46a18140d4",
+      "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+      "date": "2026-12-24",
+      "description": "Pangram Labs released Pangram 4.2, a retrained AI text detector aimed at output from the latest frontier models and mixed human-and-AI writing. On the company's internal benchmarks, pooled false positives fell from 0.014% to 0.009%. Independent research on an earlier model found a much higher false positive rate of about 2%.",
+      "score": 6,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "bde0bd4316975e27",
+      "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+      "vendor": "Industry",
+      "source": "siliconangle.com",
+      "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+      "date": "2026-12-24",
+      "description": "SiliconANGLE's weekly analysis looks at a burst of year-end AI releases alongside growing concern from the labs about controlling their own systems. It also touches on Meta's Muse agents communicating with each other and Google's reported tests of new ad features in AI search results.",
+      "score": 5,
+      "scraped_at": "2026-12-25"
+    },
+    {
+      "id": "ffc4db7543a2a952",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "vendor": "Industry",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "date": "2026-12-24",
+      "description": "The to-do app Things now supports AI assistants such as ChatGPT and Claude through a public beta of the Model Context Protocol. The support goes beyond the app's existing Siri AI integration.",
+      "score": 5,
+      "scraped_at": "2026-12-25"
     }
   ]
 }
