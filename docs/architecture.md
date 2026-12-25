@@ -217,7 +217,7 @@ Given `data/articles.json` as input, the renderer produces:
 
 | Page | Filter | Sort |
 | --- | --- | --- |
-| `index.html` (Today section) | `date == today` AND `score >= 7` | by score desc |
+| `index.html` (Today section) | `scraped_at` is today or yesterday | by score desc |
 | `index.html` (This Week section) | `date >= today - 7d`, score ≥ 7, not already shown, top 10 | newest first |
 | `archive/YYYY/MM/DD/index.html` | `date == YYYY-MM-DD` | by score desc |
 | `weekly/YYYY-WNN/index.html` | `date in week WNN`, top 15 | by score desc, with summary if exists |

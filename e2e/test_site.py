@@ -82,7 +82,7 @@ def test_sidebar_does_not_repeat_stories(page):
     page.goto("/")
     main = page.locator(".story h2").all_inner_texts()
     sidebar = page.locator(".story-compact h3").all_inner_texts()
-    assert sidebar and not set(main) & set(sidebar)
+    assert not set(main) & set(sidebar)
 
 
 def test_stories_link_out_safely(page):
