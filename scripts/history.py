@@ -60,7 +60,9 @@ def build_history(
     today: date,
     bucket: str = DEFAULT_BUCKET,
     output_dir: Path = DEFAULT_BUILD_DIR,
+    include_today: bool = True,
 ) -> None:
+    """`include_today` is for builds that render a daily page for `today`."""
     import os
     output_dir.mkdir(parents=True, exist_ok=True)
     if os.environ.get("ENV") == "prod":
@@ -68,7 +70,7 @@ def build_history(
     else:
         print("Skipping S3 date listing (ENV != prod)", file=sys.stderr)
         s3_dates = []
-    all_dates = sorted(set(s3_dates) | {today})
+    all_dates = sorted(set(s3_dates) | ({today} if include_today else set()))
     month_groups = group_by_month(all_dates)
     render_history(month_groups, output_dir)
     print(f"✓ Rendered history.html ({len(all_dates)} dates)", file=sys.stderr)

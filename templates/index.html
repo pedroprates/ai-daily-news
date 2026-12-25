@@ -16,7 +16,7 @@
   <header class="page-header">
     <div class="page-eyebrow">AI Daily Brief</div>
     <h1>{{ today_formatted }}</h1>
-    <p class="page-subtitle">Curated AI news from the last 24 hours — models, agents, enterprise, and developer tools.</p>
+    <p class="page-subtitle">Curated AI news — models, agents, enterprise, and developer tools.</p>
   </header>
 
   <div class="index-grid">
@@ -33,6 +33,7 @@
             <div class="story-inner">
               <div class="story-meta">
                 <span class="vendor-tag tag-{{ article.css_key }}">{{ article.vendor }}</span>
+                <span class="story-date">{{ article.date | datefmt }}</span>
                 {% if article.category %}<span class="story-category">{{ article.category }}</span>{% endif %}
               </div>
               <h2>{{ article.title }}</h2>

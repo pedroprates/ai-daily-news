@@ -98,7 +98,7 @@ Articles are scored 0–10 at scrape time. The rubric (refine over time):
 - **3–4:** Background coverage, opinion pieces, less novel takes on known topics.
 - **0–2:** Filler. Generally not included unless it's a slow day.
 
-The homepage "Today" section shows articles scoring ≥ 7 from the current day. "This Week" shows top 10 of last 7 days by score (regardless of threshold).
+The homepage "Today" section shows articles scraped today or yesterday. "This Week" shows the top 10 (score ≥ 7) of the last 7 days that are not already on the page, listed newest first.
 
 ### Master file: `data/articles.json`
 
@@ -218,7 +218,7 @@ Given `data/articles.json` as input, the renderer produces:
 | Page | Filter | Sort |
 | --- | --- | --- |
 | `index.html` (Today section) | `date == today` AND `score >= 7` | by score desc |
-| `index.html` (This Week section) | `date >= today - 7d`, top 10 | by score desc |
+| `index.html` (This Week section) | `date >= today - 7d`, score ≥ 7, not already shown, top 10 | newest first |
 | `archive/YYYY/MM/DD/index.html` | `date == YYYY-MM-DD` | by score desc |
 | `weekly/YYYY-WNN/index.html` | `date in week WNN`, top 15 | by score desc, with summary if exists |
 | `archive/index.html` | All days with articles | reverse chrono index |
