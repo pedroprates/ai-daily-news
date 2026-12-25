@@ -81,6 +81,7 @@ def test_deploy_skips_cloudfront_when_env_not_set(tmp_path, monkeypatch):
 
 
 def test_deploy_calls_cloudfront_when_env_set(tmp_path, monkeypatch):
+    monkeypatch.setenv("ENV", "prod")
     monkeypatch.setenv("CLOUDFRONT_DISTRIBUTION_ID", "EDFDVBD6EXAMPLE")
     (tmp_path / "index.html").write_text("<html></html>")
 

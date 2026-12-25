@@ -47,7 +47,8 @@ def test_list_s3_dates_parses_yyyy_mm_dd_keys():
     assert len(dates) == 2
 
 
-def test_build_history_includes_today(tmp_path):
+def test_build_history_includes_today(tmp_path, monkeypatch):
+    monkeypatch.setenv("ENV", "prod")
     today = date(2026, 5, 21)
     mock_s3 = MagicMock()
     mock_s3.get_paginator.return_value.paginate.return_value = [
@@ -62,7 +63,8 @@ def test_build_history_includes_today(tmp_path):
     assert "2026-05-20" in html
 
 
-def test_build_history_deduplicates_today_if_already_in_s3(tmp_path):
+def test_build_history_deduplicates_today_if_already_in_s3(tmp_path, monkeypatch):
+    monkeypatch.setenv("ENV", "prod")
     today = date(2026, 5, 20)
     mock_s3 = MagicMock()
     mock_s3.get_paginator.return_value.paginate.return_value = [
