@@ -128,7 +128,7 @@ Each article is a JSON object:
 
 - `id` is `sha256(url)[:16]` — stable, used for deduplication.
 - `score` (0–10): 9–10 = major model release or landmark research; 7–8 = notable launch or policy news; 5–6 = solid but incremental; below 5 = background/filler.
-- The homepage shows articles scoring ≥ 7 from today, plus the top 10 of the last 7 days.
+- The homepage shows today's and yesterday's scrapes, plus up to 10 other stories scoring ≥ 7 from the last 7 days, newest first.
 
 ---
 

@@ -32,7 +32,8 @@ def run(
     if today is None:
         today = date.today()
     render_module.render(today=today, output_dir=build_dir, weekly_only=weekly_only)
-    history_module.build_history(today=today, bucket=bucket, output_dir=build_dir)
+    # A weekly-only build renders no daily page, so it must not list one.
+    history_module.build_history(today=today, bucket=bucket, output_dir=build_dir, include_today=not weekly_only)
     if deploy:
         deploy_module.deploy(build_dir=build_dir, bucket=bucket)
     else:

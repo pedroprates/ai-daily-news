@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prates FYI</title>
+  <title>{% block title %}Prates FYI{% endblock %}</title>
   <link rel="icon" type="image/png" href="/imgs/favicon.png" />
   <link rel="stylesheet" href="/static/css/style.css" />
   {% block extra_head %}{% endblock %}
@@ -18,7 +18,7 @@
     <span class="sep">·</span>
     <a href="/weekly/index.html" {% if nav_active == 'weekly' %}class="active"{% endif %}>Weekly</a>
     <span class="sep">·</span>
-    <a href="/about.html">About</a>
+    <a href="/about.html" {% if nav_active == 'about' %}class="active"{% endif %}>About</a>
   </div>
 </nav>
 

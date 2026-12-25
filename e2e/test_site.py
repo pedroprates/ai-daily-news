@@ -13,15 +13,6 @@ VIEWPORTS = {
     "phone": {"width": 390, "height": 844},
 }
 
-# These exist in the S3 bucket but not in the repository, so a local build
-# cannot serve them. Remove each entry once the file is committed.
-NOT_IN_REPO = {"/about.html", "/imgs/favicon.png"}
-
-# Known bug: the nav is wider than a phone screen (30px with the fonts it was
-# measured with; font width varies by machine). Set to 0 once it is fixed.
-MAX_SIDEWAYS_SCROLL = {"desktop": 0, "tablet": 0, "phone": 40}
-
-
 def page_paths(site):
     return {
         "home": "/",
@@ -29,6 +20,8 @@ def page_paths(site):
         "archive": "/history.html",
         "weekly-index": "/weekly/index.html",
         "weekly": f"/weekly/{site['week']}/index.html",
+        "about": "/about.html",
+        "not-found": "/404.html",
     }
 
 
@@ -44,7 +37,7 @@ def page(browser, base_url, viewport):
     problems = []
 
     def on_response(response):
-        if response.status >= 400 and urlsplit(response.url).path not in NOT_IN_REPO:
+        if response.status >= 400:
             problems.append(f"{response.status} {response.url}")
 
     page.on("response", on_response)
@@ -55,7 +48,7 @@ def page(browser, base_url, viewport):
     assert not problems, problems
 
 
-@pytest.mark.parametrize("name", ["home", "daily", "archive", "weekly-index", "weekly"])
+@pytest.mark.parametrize("name", ["home", "daily", "archive", "weekly-index", "weekly", "about", "not-found"])
 def test_page_renders(page, site, viewport, name):
     response = page.goto(page_paths(site)[name], wait_until="networkidle")
 
@@ -67,7 +60,7 @@ def test_page_renders(page, site, viewport, name):
     page.screenshot(path=SCREENSHOTS / f"{name}-{viewport}.png")
 
     overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
-    assert overflow <= MAX_SIDEWAYS_SCROLL[viewport], f"page scrolls sideways by {overflow}px"
+    assert overflow <= 0, f"page scrolls sideways by {overflow}px"
 
 
 def test_reader_can_reach_archive_and_weekly(page, site):
@@ -83,6 +76,13 @@ def test_reader_can_reach_archive_and_weekly(page, site):
     page.locator(".wi-week-link").first.click()
     expect(page).to_have_url(f"/weekly/{site['week']}/index.html")
     expect(page.locator(".wk-article-row").first).to_be_visible()
+
+
+def test_sidebar_does_not_repeat_stories(page):
+    page.goto("/")
+    main = page.locator(".story h2").all_inner_texts()
+    sidebar = page.locator(".story-compact h3").all_inner_texts()
+    assert not set(main) & set(sidebar)
 
 
 def test_stories_link_out_safely(page):
@@ -105,7 +105,7 @@ def test_no_broken_internal_links(build_dir, base_url, browser):
         hrefs = page.eval_on_selector_all("a[href]", "els => els.map(e => e.getAttribute('href'))")
         for href in hrefs:
             target = urlsplit(urljoin(base_url + path, href))
-            if target.netloc != urlsplit(base_url).netloc or target.path in NOT_IN_REPO:
+            if target.netloc != urlsplit(base_url).netloc:
                 continue
             file = build_dir / target.path.lstrip("/")
             if file.is_dir():

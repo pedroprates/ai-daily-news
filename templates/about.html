@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block title %}About — Prates FYI{% endblock %}
+
+{% block extra_head %}
+  <style>
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    header.hero {
+      margin-bottom: 48px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    header.hero .eyebrow {
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--amber);
+      margin-bottom: 14px;
+    }
+    header.hero h1 {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    header.hero p.lede {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 640px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+    section h2 {
+      font-size: 13px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    section p {
+      margin-bottom: 14px;
+    }
+    section p:last-child {
+      margin-bottom: 0;
+    }
+    section a {
+      color: var(--amber);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--amber);
+    }
+    section a:hover {
+      border-bottom-style: solid;
+    }
+
+    .stack {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 22px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .stack .row {
+      display: flex;
+      gap: 14px;
+      padding: 6px 0;
+    }
+    .stack .row + .row {
+      border-top: 1px dashed var(--border);
+    }
+    .stack .k {
+      color: var(--amber);
+      min-width: 130px;
+      flex-shrink: 0;
+    }
+    .stack .v {
+      color: var(--text);
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .stack .v a {
+      color: var(--muted);
+      border-bottom: 1px dashed var(--border);
+    }
+    .stack .v a:hover {
+      color: var(--amber);
+      border-bottom-color: var(--amber);
+    }
+
+    .diagram-wrap {
+      margin-top: 20px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .diagram-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+{% endblock %}
+
+{% block body %}
+<main>
+  <header class="hero">
+    <div class="eyebrow">About this site</div>
+    <h1>AI Daily Brief</h1>
+    <p class="lede">
+      A personal, automatically-generated digest of the day's AI
+      news — the things worth knowing about models, tools, and how
+      the industry is actually using them.
+    </p>
+  </header>
+
+  <section>
+    <h2>What it is</h2>
+    <p>
+      Every morning at 04:30 SP time, a scheduled Claude routine searches
+      the past 24 hours of AI news across the main vendors — Anthropic,
+      OpenAI, Google, xAI, Microsoft, Apple, Meta, Cursor — and a short
+      list of reputable press. It picks six to ten stories worth reading,
+      scores them, and commits a structured JSON file to this repository.
+    </p>
+    <p>
+      From there, a GitHub Actions pipeline takes over: it validates the
+      JSON, merges it into a master article list, renders HTML from
+      Jinja2 templates, and deploys to S3 via CloudFront. The briefing
+      at <a href="/">prates.fyi</a> is always the most recent edition.
+      Older editions live in the <a href="/history.html">archive</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>How it started</h2>
+    <p>
+      Version 1 was a single Claude routine that did everything in one
+      shot: search the web, write styled HTML, and push it directly to
+      S3. No repository, no pipeline, no schema — just a script that
+      produced a page. That worked until it didn't. The HTML drifted,
+      the styling fell out of sync with the rest of the site, and there
+      was no clean way to fix a bad run without re-running the whole
+      thing. It staled in exactly the way you'd expect.
+    </p>
+    <p>
+      Version 2 separates the concerns properly. The routine's only job
+      is journalism: research the news, write a JSON file, commit it.
+      Everything else — validation, deduplication, rendering, deployment
+      — is handled by the pipeline. The AI does the reporting; the repo
+      does the publishing.
+    </p>
+    <div class="diagram-wrap">
+      <img src="/imgs/architecture-diagram.svg" alt="Architecture diagram" />
+    </div>
+  </section>
+
+  <section>
+    <h2>Source trust</h2>
+    <p>
+      The routine sticks to official vendor domains (anthropic.com,
+      openai.com, blog.google, and similar) and a short list of reputable
+      press (TechCrunch, The Verge, Ars Technica, Reuters, Bloomberg).
+      Look-alike or low-signal domains are skipped. When a search snippet
+      isn't enough, it fetches and verifies the source before citing it.
+    </p>
+  </section>
+
+  <section>
+    <h2>Who it's for</h2>
+    <p>
+      Mostly: me, at breakfast, on a tablet. If you stumbled onto it and
+      find it useful — welcome. More of what I'm working on lives at
+      <a href="https://github.com/pedroprates">github.com/pedroprates</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Stack</h2>
+    <div class="stack">
+      <div class="row">
+        <span class="k">Research</span>
+        <span class="v">Claude scheduled routine (claude.ai)</span>
+      </div>
+      <div class="row">
+        <span class="k">Pipeline</span>
+        <span class="v">GitHub Actions</span>
+      </div>
+      <div class="row">
+        <span class="k">Renderer</span>
+        <span class="v">Python 3.11 + Jinja2</span>
+      </div>
+      <div class="row">
+        <span class="k">Hosting</span>
+        <span class="v">S3 + CloudFront</span>
+      </div>
+      <div class="row">
+        <span class="k">Source</span>
+        <span class="v">
+          <a href="https://github.com/pedroprates/ai-daily-news">github.com/pedroprates/ai-daily-news</a>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    prates.fyi — built with Claude Code ·
+    <a href="https://github.com/pedroprates" style="color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--border);">github.com/pedroprates</a>
+  </footer>
+</main>
+{% endblock %}

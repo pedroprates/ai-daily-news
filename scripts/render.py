@@ -53,13 +53,18 @@ def filter_archive_articles(articles: list, today: date) -> list:
     return sorted(filtered, key=lambda a: (-a["score"], a["id"]))
 
 
-def filter_week_articles(articles: list, today: date) -> list:
+def filter_week_articles(articles: list, today: date, shown: list = ()) -> list:
+    """Top 10 of the last 7 days that are not already `shown`, newest first."""
+    shown_ids = {a["id"] for a in shown}
     cutoff = (today - timedelta(days=7)).isoformat()
     filtered = [
         a for a in articles
-        if a["scraped_at"] >= cutoff and a["score"] >= 7
+        if cutoff <= a["scraped_at"] <= today.isoformat()
+        and a["score"] >= 7
+        and a["id"] not in shown_ids
     ]
-    return sorted(filtered, key=lambda a: (-a["score"], a["id"]))[:10]
+    top = sorted(filtered, key=lambda a: (-a["score"], a["id"]))[:10]
+    return sorted(top, key=lambda a: a["date"], reverse=True)
 
 
 def group_by_vendor(articles: list) -> list:
@@ -195,7 +200,7 @@ def build_jinja_env() -> Environment:
 
 def render_index(env: Environment, today: date, articles: list, output_dir: Path) -> None:
     today_articles = filter_today_articles(articles, today)
-    week_articles = filter_week_articles(articles, today)
+    week_articles = filter_week_articles(articles, today, shown=today_articles)
     today_groups = group_by_vendor(today_articles)
 
     html = env.get_template("index.html").render(
@@ -211,7 +216,7 @@ def render_index(env: Environment, today: date, articles: list, output_dir: Path
 def render_daily(env: Environment, today: date, articles: list, output_dir: Path) -> None:
     archive_articles = filter_archive_articles(articles, today)
     article_groups = group_by_vendor(archive_articles)
-    week_articles = filter_week_articles(articles, today)
+    week_articles = filter_week_articles(articles, today, shown=archive_articles)
 
     html = env.get_template("daily.html").render(
         nav_active="archive",
@@ -221,6 +226,12 @@ def render_daily(env: Environment, today: date, articles: list, output_dir: Path
         week_articles=week_articles,
     )
     (output_dir / f"{today.isoformat()}.html").write_text(html)
+
+
+def render_fixed_pages(env: Environment, output_dir: Path) -> None:
+    """Pages with no article data: About and the not-found page."""
+    (output_dir / "about.html").write_text(env.get_template("about.html").render(nav_active="about"))
+    (output_dir / "404.html").write_text(env.get_template("404.html").render(nav_active=None))
 
 
 def copy_static(output_dir: Path) -> None:
@@ -253,6 +264,7 @@ def render(
     render_weekly_index(env, articles, output_dir, today)
     for week_iso in weeks_from_articles(articles):
         render_weekly_week(env, week_iso, articles, output_dir)
+    render_fixed_pages(env, output_dir)
     copy_static(output_dir)
     print(f"✓ Rendered to {output_dir}", file=sys.stderr)
 
