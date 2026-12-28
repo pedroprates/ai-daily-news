@@ -1,0 +1,90 @@
+[
+  {
+    "id": "999470158c702314",
+    "title": "Add December 25 mathematics manuscripts and Lean formalizations by dr-openai",
+    "vendor": "OpenAI",
+    "source": "github.com",
+    "url": "https://github.com/openai/math/pull/11",
+    "date": "2026-12-27",
+    "description": "OpenAI merged eight manuscripts and accompanying Lean code into its public math repository, claiming a proof of the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields. The batch extends its December 19 release, which covered only the rank part of the conjecture. The claim has not been peer reviewed.",
+    "score": 8,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "4633a6860aaa73a1",
+    "title": "Trump says he will let export-control bill become law without his signature",
+    "vendor": "Industry",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "date": "2026-12-27",
+    "description": "President Trump said he will neither sign nor veto the AI chip export-control bill, allowing it to become law while calling it \"bad and dangerous.\" The bill bans sales of Nvidia's Blackwell chips to China and requires the administration to notify Congress when certain other chips are approved for sale there.",
+    "score": 8,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "a696edd28276d6cb",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "vendor": "Google",
+    "source": "deepmind.google",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27",
+    "description": "Google DeepMind is rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop them being used to break widely used cryptographic schemes, and will update its prohibited use policy to match. Defensive work such as porting code to post-quantum cryptography remains supported. Google acknowledges the guardrails may sometimes refuse legitimate requests.",
+    "score": 7,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "c9236509423e6aa4",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "vendor": "Industry",
+    "source": "thehackernews.com",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "date": "2026-12-28",
+    "description": "Mistral AI told affected customers that an intruder accessed a limited number of its Vibe cloud sandboxes created on November 3 and 4. The sandboxes may have held GitHub source code, uploaded files and session history, and Mistral says it cannot confirm what was copied. It advises users to revoke and replace any credentials that may have been exposed.",
+    "score": 7,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "29d560c9884a3aa0",
+    "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+    "date": "2026-12-27",
+    "description": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week. The campaign adds to a run of year-end incidents in which attackers are suspected of using AI tools.",
+    "score": 7,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "8b142eca1bf6a130",
+    "title": "AI agents killed the software seat’s dominance. Now someone has to define “resolved”",
+    "vendor": "Industry",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/12/27/ai-agents-software-seat-pricing-outcome-resolved-definition/",
+    "date": "2026-12-27",
+    "description": "Fortune examines how AI agents are pushing enterprise software from per-seat to outcome-based pricing, with Salesforce's agent billing $0.99 per resolved conversation and ServiceNow combining seats with AI credits. Gartner estimates up to $234 billion of enterprise application spending is exposed by 2030. Only 21% of service leaders had cut human agent headcount because of AI.",
+    "score": 6,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "8ccddbd2c51b8a2a",
+    "title": "AI is done waiting for your prompts, heralding a new era",
+    "vendor": "Industry",
+    "source": "axios.com",
+    "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+    "date": "2026-12-27",
+    "description": "Axios reports on the shift toward proactive AI agents that act without being prompted, such as Google's new Gemini agent flagging unpaid bills or double bookings. OpenAI, Google, Microsoft and Meta say they are building agents that also know when to stay quiet.",
+    "score": 6,
+    "scraped_at": "2026-12-28"
+  },
+  {
+    "id": "feac6f0f4d6c1a52",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "2026-12-27",
+    "description": "TechCrunch rounds up a series of year-end security incidents across Asia-Pacific, including the suspected AI-assisted attacks on China's payment sector. A breach involving Japan's Mynaportal platform may have exposed data on 300,000 people, and unauthorized access to a system in Singapore exposed personal data of around 1.1 million.",
+    "score": 5,
+    "scraped_at": "2026-12-28"
+  }
+]
