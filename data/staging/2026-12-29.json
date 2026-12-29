@@ -1,0 +1,68 @@
+[
+  {
+    "id": "84c9a722aa11141b",
+    "title": "Anthropic removes Claude Desktop module that collected user device data",
+    "vendor": "Anthropic",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "date": "2026-12-28",
+    "description": "Anthropic removed a hidden module called Umber Finch from Claude Desktop after a researcher found it was collecting detailed information about users' devices. The company said it was a test on some accounts, meant to catch account farms and people reselling access to Claude, and that it did not read chats. Anthropic says the test has ended.",
+    "score": 8,
+    "scraped_at": "2026-12-29"
+  },
+  {
+    "id": "3c5b08a6e3641098",
+    "title": "Stalled growth and soaring costs reportedly threaten OpenAI's $1T IPO plan",
+    "vendor": "OpenAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+    "date": "2026-12-28",
+    "description": "Prospective investors in OpenAI's planned IPO are having second thoughts over whether its revenue justifies the valuation, according to a Financial Times report. OpenAI reportedly spent $13.5 billion last quarter, while annualized revenue has held at about $50 billion. The company is now targeting a listing in the first half of 2027.",
+    "score": 8,
+    "scraped_at": "2026-12-29"
+  },
+  {
+    "id": "d12cf198f550c102",
+    "title": "OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads",
+    "vendor": "OpenAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+    "date": "2026-12-28",
+    "description": "OpenAI's Codex Cloud can now show live, interactive app previews on iPhone and iPad, so users can describe, test and revise an app from ChatGPT without a Mac. Previews run in a browser and support a subset of SwiftUI; building, signing and installing an app still requires Xcode on a Mac. The feature is available to ChatGPT Plus, Pro and Business subscribers with Codex Cloud access.",
+    "score": 7,
+    "scraped_at": "2026-12-29"
+  },
+  {
+    "id": "018aafb49a16e42e",
+    "title": "Can a word-guessing game keep AI under control?",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-28",
+    "description": "OpenAI chief scientist Jakub Pachocki has proposed using perplexity, a measure of how well a model predicts the next word, to set shared limits on the pace of AI development. A METR analysis found that the base models behind GPT-4o and o1 had the same score despite o1's much stronger math and coding, because the metric misses gains from post-training and extra reasoning time. Researchers told TechCrunch the figure is worth disclosing but should not be the only measure.",
+    "score": 7,
+    "scraped_at": "2026-12-29"
+  },
+  {
+    "id": "fe76d87f622424bf",
+    "title": "Hackers breach Ansible Galaxy automation workflow registry",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+    "date": "2026-12-28",
+    "description": "Hackers breached Ansible Galaxy, the official registry for sharing open-source Ansible automation workflows. Lava researchers said the speed of the attacker's activity raises the possibility that AI tools were used in the attack.",
+    "score": 6,
+    "scraped_at": "2026-12-29"
+  },
+  {
+    "id": "af6867729c1392ee",
+    "title": "Few people trust AI with their money. Finance apps are pushing it anyway",
+    "vendor": "Industry",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/",
+    "date": "2026-12-28",
+    "description": "A FINRA survey found that 76% of respondents were uncomfortable entering personal financial details into an AI chatbot. Finance apps are nonetheless continuing to expand their AI features.",
+    "score": 5,
+    "scraped_at": "2026-12-29"
+  }
+]
