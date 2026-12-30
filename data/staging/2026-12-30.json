@@ -1,0 +1,79 @@
+[
+  {
+    "id": "c31ad91e91a56981",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "vendor": "Google",
+    "source": "thehackernews.com",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "date": "2026-12-29",
+    "description": "Google disclosed that an unknown attacker exploited an employee credential flaw on December 24 and 25 to breach a standalone cloud testing environment and copy code from two Gemini 4 models, Hydrogen and Carbon. The company says access has been blocked and that it found no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google is working with law enforcement and did not identify the specific flaw or who was responsible.",
+    "score": 9,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "ed00044ed5dc1389",
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "vendor": "OpenAI",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "date": "2026-12-30",
+    "description": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips, CNBC reports, citing The Information. Oracle would then lease the chips to OpenAI.",
+    "score": 7,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "6786eb116754e9ca",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "vendor": "Meta",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "date": "2026-12-29",
+    "description": "A recording obtained by The New York Times captures Meta chief AI officer Alexandr Wang telling a private Greenoaks event last summer that AI will outperform people at building businesses and that large tech companies could hollow out the economy. The remarks contrast with Mark Zuckerberg's public position that AI should empower workers rather than replace them. Wang apologized on X for his language and said the excerpts were taken out of context.",
+    "score": 7,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "342f77946780c1c8",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "vendor": "Industry",
+    "source": "thehackernews.com",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "date": "2026-12-29",
+    "description": "Attackers are exploiting CVE-2026-81735, a missing-authentication flaw in MCP servers bundled with ByteDance's open-source UI-TARS agent that can allow arbitrary command execution. ByteDance merged a fix on GitHub but never shipped it to npm, and the project was archived in November, leaving three packages vulnerable. Recommended steps include removing the project, checking for unexpected child processes, and binding servers to localhost.",
+    "score": 7,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "a90968aa4eccebad",
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "vendor": "Anthropic",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "date": "2026-12-29",
+    "description": "Anthropic ended a fraud-prevention test that gathered device information through Claude Desktop after privacy complaints. The company said the tool ran on less than 10% of Free, Pro, Max, and Ultra accounts between December 15 and 27, and that the collected data is being deleted. Code for a similar test in the iOS and Android apps has also been disabled.",
+    "score": 7,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "9029bbdd3760f7fe",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29",
+    "description": "TechCrunch reports that investors expect using AI to become cheaper in 2027 while the cost of building it rises. One investor predicts that GPU rental prices will double during the year.",
+    "score": 6,
+    "scraped_at": "2026-12-30"
+  },
+  {
+    "id": "21022bb6a336fa50",
+    "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+    "vendor": "Industry",
+    "source": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29",
+    "description": "TechCrunch rounds up Nvidia's largest startup investments since 2023. They include $30 billion put into OpenAI's $122 billion round in March 2026 and participation in a $3 billion December round valuing the maker of the coding agent Devin at $78 billion. Nvidia also joined a $1.3 billion November round for generative media host Fal.",
+    "score": 5,
+    "scraped_at": "2026-12-30"
+  }
+]
