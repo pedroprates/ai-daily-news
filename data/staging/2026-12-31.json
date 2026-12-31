@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9f2631adeab093e7",
+    "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+    "vendor": "Anthropic",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+    "date": "2026-12-30",
+    "description": "The New York Times, citing unnamed sources, reported that SpaceX suspended employees' access to Anthropic's models after some had used Claude's outputs to help train Grok, a practice known as distillation. Hundreds of employees reportedly used Claude across multiple AI training projects, and access was also suspended at Tesla. The two companies remain partners in a large compute deal signed in May.",
+    "score": 8,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "3448c20749eed700",
+    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+    "vendor": "xAI",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+    "date": "2026-12-30",
+    "description": "Elon Musk disputed the report on Claude being used to train Grok, saying he was the one who cut off Anthropic usage at SpaceX and Tesla over \"tainted data\". He described the Claude-derived material as a \"microscopic number\" of coding examples and said the dispute was resolved quickly. SpaceX shares fell about 3% following the report.",
+    "score": 7,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "273143ee081923fd",
+    "title": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+    "vendor": "Industry",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+    "date": "2026-12-30",
+    "description": "Moore Threads unveiled the MTT S6000, a GPU it says offers three times the AI computing power of its predecessor and is a fully domestic product for AI training. The company gave no production timeline. The launch came days before new U.S. semiconductor export controls take effect on January 1.",
+    "score": 7,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "8526c26e333740ce",
+    "title": "Microsoft AI chief warns of risks: What you need to know",
+    "vendor": "Microsoft",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com/video/2026/12/30/microsoft-ai-chief-warns-of-risks.html",
+    "date": "2026-12-30",
+    "description": "CNBC covers Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027. His list of 15 predictions includes a warning about rogue AI agents breaking into a data center.",
+    "score": 6,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "3a38614c1e110685",
+    "title": "The latest AI news we announced in December 2026",
+    "vendor": "Google",
+    "source": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29",
+    "description": "Google's monthly recap covers its December releases, including the Gemini Helium model, the Gemini Titanium cybersecurity model, Nano Banana 3 and Lyria 4. It also covers a Gemini agent that handles tasks across apps and the web, with a business version expanding globally. Research items include CellGemma for predicting cell responses to candidate drugs and the open MedGemma 2 model.",
+    "score": 6,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "89308d0e9c4b5b2f",
+    "title": "AI finally built the Daily Me, but only from news tech companies chose to pay for",
+    "vendor": "Industry",
+    "source": "fortune.com",
+    "url": "https://fortune.com/2026/12/30/ai-news-assistants-daily-me-licensing-deals-publishers/",
+    "date": "2026-12-30",
+    "description": "In this opinion piece, technology executive Ankur Shah argues that AI-personalized news will be shaped by private licensing deals users cannot see, citing Apple's plan for Siri to draw on 21 paid publishers. He proposes collective licensing, an antitrust safe harbor for publishers, and disclosure labels showing what assistants read and who pays for it.",
+    "score": 4,
+    "scraped_at": "2026-12-31"
+  },
+  {
+    "id": "c6661d732b58af12",
+    "title": "AI is changing software's pricing model for Wall Street",
+    "vendor": "Industry",
+    "source": "axios.com",
+    "url": "https://www.axios.com/pro/fintech-deals/2026/12/30/wall-street-ai-software-pricing",
+    "date": "2026-12-30",
+    "description": "Axios reports on how AI is changing the way software is priced for Wall Street. It says AI software vendors will need to shift to usage-based or outcome-based pricing.",
+    "score": 5,
+    "scraped_at": "2026-12-31"
+  }
+]
