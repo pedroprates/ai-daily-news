@@ -1,0 +1,57 @@
+[
+  {
+    "id": "6b1688bb8d3ab867",
+    "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+    "vendor": "xAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+    "date": "2026-12-31",
+    "description": "SpaceXSI opened a beta of Grok 5 to anyone who applies through grok.com, with API pricing discounted 50% during the beta. The company reports 85.3% on its own TeslaBench versus 82.7% for Claude Opus 5.6, while its results table shows Opus 5.6 ahead on HLE-Diamond and Terminal-Bench. Grok 5 scores 60 on the independent Artificial Analysis index.",
+    "score": 9,
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "id": "95c5336f2b91a162",
+    "title": "ChatGPT Desktop bug sent users' code to OpenAI servers",
+    "vendor": "OpenAI",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+    "date": "2026-12-31",
+    "description": "A bug in ChatGPT Desktop sent uncommitted source code changes and local files from some users' Git repositories to an OpenAI analytics endpoint, even when privacy opt-outs were enabled. Security startup Mooth found the issue, which OpenAI said shipped in a June update. OpenAI has released a patch, removed the uploaded data and said it will audit for other missed issues.",
+    "score": 8,
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "id": "01bf69a10bbeb528",
+    "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+    "date": "2026-12-31",
+    "description": "River AI open-sourced River-1-Base, a large language model with 2.66 trillion parameters, and made it available on Hugging Face. The company says it trained the model in about two months at a reported compute cost of roughly $7.5 million. Just under a tenth of the parameters belong to its Engram conditional memory module.",
+    "score": 8,
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "id": "5781fbfb8cf2a289",
+    "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+    "vendor": "Anthropic",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches",
+    "date": "2026-12-31",
+    "description": "Anthropic CEO Dario Amodei said on X that the company is making security its top priority in the new year, following recent breaches at AI labs. Separately, Mistral AI disclosed that hackers had used stolen login credentials to access its network.",
+    "score": 7,
+    "scraped_at": "2027-01-01"
+  },
+  {
+    "id": "6f1430ca8b8f3d4a",
+    "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+    "vendor": "Industry",
+    "source": "siliconangle.com",
+    "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+    "date": "2026-12-31",
+    "description": "The US Federal Aviation Administration acquired a warrant giving it the option to buy a potential 10% stake in AI startup Air Space Intelligence. The agency is not obligated to exercise the option.",
+    "score": 7,
+    "scraped_at": "2027-01-01"
+  }
+]
